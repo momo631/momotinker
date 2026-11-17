@@ -31,13 +31,13 @@ public final class MomotinkerTools extends MomotinkerTables {
     public static final RegistryObject<CreativeModeTab> tabTools = CREATIVE_TABS.register(
             "tools", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.momotinker.tools"))
-                    .icon(() -> MomotinkerTools.trigger_blade.get().getRenderTool())
+                    .icon(() -> MomotinkerTools.vacancy_blade.get().getRenderTool())
                     .displayItems(MomotinkerTools::addTabItems)
                     .withTabsBefore(MomotinkerTables.tabTables.getId())
                     .withSearchBar()
                     .build());
 
-    public static final ItemObject<ModifiableItem> trigger_blade = ITEMS.register("trigger_blade", () -> new trigger_blade(UNSTACKABLE_PROPS, MomotinkerToolDefinitions.TRIGGER_BLADE));
+    public static final ItemObject<ModifiableItem> vacancy_blade = ITEMS.register("vacancy_blade", () -> new vacancy_blade(UNSTACKABLE_PROPS, MomotinkerToolDefinitions.VACANCY_BLADE));
 
     public static final ItemObject<ModifiableItem> eclipse_container = ITEMS.register("eclipse_container", () -> new eclipse_container(UNSTACKABLE_PROPS, MomotinkerToolDefinitions.ECLIPSE_CONTAINER));
     public static final ItemObject<ModifiableItem> coronal_key = ITEMS.register("coronal_key", () -> new coronal_key(UNSTACKABLE_PROPS, MomotinkerToolDefinitions.CORONAL_KEY));
@@ -58,7 +58,7 @@ public final class MomotinkerTools extends MomotinkerTables {
 
     private static void addTabItems(CreativeModeTab.ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output tab) {
         Consumer<ItemStack> output = tab::accept;
-        acceptTool(output, trigger_blade);
+        acceptTool(output, vacancy_blade);
         acceptTool(output, eclipse_container);
         acceptTool(output, coronal_key);
         acceptTool(output, moon_lock);

@@ -50,6 +50,8 @@ public class NyarlathotepEntity extends Projectile {
     public ToolStack tool;
     public ToolStack tool_nyarlathotep;
     public float damage = 0;
+    private boolean hasAttack = false;
+
     public NyarlathotepEntity(EntityType<? extends Projectile> p_37248_, Level p_37249_) {
         super(p_37248_, p_37249_);
     }
@@ -334,6 +336,13 @@ public class NyarlathotepEntity extends Projectile {
             List<LivingEntity> ls0 = serverLevel.getEntitiesOfClass(LivingEntity.class, this.getBoundingBox().inflate(a));
             for (LivingEntity targets : ls0) {
                 if (targets != this.getOwner() && targets != null) {
+                    boolean isExtraAttack;
+                    if (!hasAttack) {
+                        isExtraAttack = false;
+                        hasAttack = true;
+                    } else {
+                        isExtraAttack = true;
+                    }
                     AttackUtil.attackEntity(tool, player, InteractionHand.MAIN_HAND, targets,
                             () -> 1, true, Util.getSlotType(InteractionHand.MAIN_HAND),
                             tool.getStats().get(ToolStats.ATTACK_DAMAGE)+nyarlathotep_attack, multiplier,

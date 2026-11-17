@@ -2,7 +2,7 @@ package com.momosensei.momotinker.entity;
 
 import com.momosensei.momotinker.Items.tool.divine_punishment_spear;
 import com.momosensei.momotinker.Items.tool.entropy_burning_cannon;
-import com.momosensei.momotinker.Items.tool.trigger_blade;
+import com.momosensei.momotinker.Items.tool.vacancy_blade;
 import com.momosensei.momotinker.entity.NyarlathotepEntity.NyarlathotepEntity;
 import com.momosensei.momotinker.particle.SlashStrikeOptions;
 import com.momosensei.momotinker.register.*;
@@ -25,7 +25,7 @@ import static slimeknights.tconstruct.library.tools.stat.ToolStats.ACCURACY;
 
 public class MomotinkerEntitiesCreate {
     public static void createSlash(ServerPlayer player) {
-        if (!(player.getMainHandItem().getItem() instanceof trigger_blade) || player.getAttackStrengthScale(0) != 1 || !checkOffHand(player)) {
+        if (!(player.getMainHandItem().getItem() instanceof vacancy_blade) || player.getAttackStrengthScale(0) != 1 || !checkOffHand(player)) {
             return;
         }
         ToolStack tool = ToolStack.from(player.getMainHandItem());

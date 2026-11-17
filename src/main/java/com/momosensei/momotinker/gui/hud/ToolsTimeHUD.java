@@ -34,7 +34,7 @@ public class ToolsTimeHUD {
         if (player == null) {
             return;
         }
-        if (!(player.getItemBySlot(EquipmentSlot.MAINHAND).is(trigger_blade.get())
+        if (!(player.getItemBySlot(EquipmentSlot.MAINHAND).is(vacancy_blade.get())
                 || player.getItemBySlot(EquipmentSlot.MAINHAND).is(divine_punishment_spear.get())
                 || player.getItemBySlot(EquipmentSlot.MAINHAND).is(entropy_burning_sword.get())
                 || player.getItemBySlot(EquipmentSlot.MAINHAND).is(entropy_burning_riding_spear.get())

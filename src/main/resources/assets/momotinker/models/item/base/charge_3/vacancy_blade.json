@@ -1,0 +1,28 @@
+{
+  "parent": "forge:item/default",
+  "gui_light": "front",
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [ 25, 205, -55 ],
+      "translation": [-12, -6, -8],
+      "scale": [ 2, 2, 1 ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [ 25, 25, 55 ],
+      "translation": [-12, -6, -8],
+      "scale": [ 2, 2, 1 ]
+    },
+
+
+    "thirdperson_righthand": {
+      "rotation": [ 50, -175, -65 ],
+      "translation": [2, -3, 1],
+      "scale": [ 2, 2, 1 ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [ 50, 5, 65 ],
+      "translation": [2, -3, 1],
+      "scale": [ 2, 2, 1 ]
+    }
+  }
+}

@@ -272,8 +272,8 @@
 
   "itemGroup.momotinker.tools": "墨工坊模组-工具",
 
-  "item.momotinker.trigger_blade": "扳机横刀",
-  "item.momotinker.trigger_blade.description": "[双手武器]\n拥有特殊攻击手段的近战武器。右键可进行蓄力，蓄力完成后松开可发出斩击，造成范围爆发伤害。\n每点初速度增加斩击伤害20%。\n精密度会随机增加伤害，每点使能随机到的最大值提升50%",
+  "item.momotinker.vacancy_blade": "斩空太刀",
+  "item.momotinker.vacancy_blade.description": "[双手武器]\n拥有特殊攻击手段的近战武器。右键可进行蓄力发出斩击，造成范围爆发伤害。\n每点初速度增加斩击伤害20%。\n精密度会随机增加伤害，每点使能随机到的最大值提升50%",
 
   "item.momotinker.divine_punishment_spear": "天谴之矛",
   "item.momotinker.divine_punishment_spear.description": "[双手武器][古代神兵]:遗落于深谙古城;\n超高攻速与攻击距离的单体型近战武器，右键蓄力释放时可短暂冲刺",

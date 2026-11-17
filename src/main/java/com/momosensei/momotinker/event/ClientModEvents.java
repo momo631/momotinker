@@ -27,7 +27,7 @@ public class ClientModEvents {
             MenuScreens.register(MomotinkerMenus.Incarnon_menu.get(), IncarnonScreen::new);
 //            MenuScreens.register(MomotinkerMenus.special_tinker_station.get(), STinkerStationScreen::new);
 
-            TinkerItemProperties.registerBrokenProperty(trigger_blade.get());
+            TinkerItemProperties.registerBrokenProperty(vacancy_blade.get());
             TinkerItemProperties.registerBrokenProperty(divine_punishment_spear.get());
             TinkerItemProperties.registerBrokenProperty(entropy_burning_cube.get());
             TinkerItemProperties.registerBrokenProperty(entropy_burning_cannon.get());
@@ -41,7 +41,7 @@ public class ClientModEvents {
             TinkerItemProperties.registerBrokenProperty(pneumatic_sword.get());
             TinkerItemProperties.registerBrokenProperty(gungnir.get());
 
-            TinkerItemProperties.registerToolProperties(trigger_blade.get());
+            TinkerItemProperties.registerToolProperties(vacancy_blade.get());
             TinkerItemProperties.registerToolProperties(divine_punishment_spear.get());
             TinkerItemProperties.registerToolProperties(entropy_burning_cube.get());
             TinkerItemProperties.registerToolProperties(entropy_burning_riding_spear.get());

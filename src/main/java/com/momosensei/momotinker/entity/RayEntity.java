@@ -27,6 +27,7 @@ public class RayEntity extends Projectile {
     public ToolStack tool =null;
     public float scale =1;
     public List<AABB> aabbList =new ArrayList<>(List.of());
+    private boolean hasAttack = false;
 
     public RayEntity(EntityType<? extends Projectile> p_37248_, Level p_37249_) {
         super(p_37248_, p_37249_);
@@ -84,8 +85,15 @@ public class RayEntity extends Projectile {
                     List<Entity> ls0 = this.level().getEntitiesOfClass(Entity.class, aabb.inflate(-0.2));
                     for (Entity target : ls0) {
                         if (target != null && !(target instanceof Player) && target != this.getOwner()&& this.getOwner() instanceof Player player&& !ls1.contains(target)) {
+                            boolean isExtraAttack;
+                            if (!hasAttack) {
+                                isExtraAttack = false;
+                                hasAttack = true;
+                            } else {
+                                isExtraAttack = true;
+                            }
                             target.invulnerableTime = 0;
-                            AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, target, () -> 1, true, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage,1f ,false, true, true,true);
+                            AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, target, () -> 1, isExtraAttack, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage,1f ,false, true, true,true);
                             target.invulnerableTime = 0;
                             ls1.add(target);
                         }

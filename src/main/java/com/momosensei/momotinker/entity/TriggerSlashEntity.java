@@ -24,6 +24,7 @@ public class TriggerSlashEntity extends Projectile {
     public float damagemultiplier=0;
     public float angle ;
     public float range = 0f;
+    private boolean hasAttack = false;
 
     public TriggerSlashEntity(EntityType<? extends Projectile> p_37248_, Level p_37249_) {
         super(p_37248_, p_37249_);
@@ -64,8 +65,15 @@ public class TriggerSlashEntity extends Projectile {
         List<Entity> ls0 = this.level().getEntitiesOfClass(Entity.class, aabb);
         for (Entity targets : ls0) {
             if (targets != getOwner()) {
+                boolean isExtraAttack;
+                if (!hasAttack) {
+                    isExtraAttack = false;
+                    hasAttack = true;
+                } else {
+                    isExtraAttack = true;
+                }
                 targets.invulnerableTime = 0;
-                AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, targets, () -> 1, true, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, this.damagemultiplier, false, true, true, true);
+                AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, targets, () -> 1, isExtraAttack, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, this.damagemultiplier, false, true, true, true);
                 targets.invulnerableTime = 0;
             }
         }

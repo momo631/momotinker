@@ -12,7 +12,7 @@ public class MomotinkerToolDefinitions {
     private static ToolStatId name(String name) {
         return new ToolStatId(Momotinker.MOD_ID, name);
     }
-    public static final ToolDefinition TRIGGER_BLADE = ToolDefinition.create(MomotinkerTools.trigger_blade);
+    public static final ToolDefinition VACANCY_BLADE = ToolDefinition.create(MomotinkerTools.vacancy_blade);
     public static final ToolDefinition ECLIPSE_CONTAINER = ToolDefinition.create(MomotinkerTools.eclipse_container);
     public static final ToolDefinition CORONAL_KEY = ToolDefinition.create(MomotinkerTools.coronal_key);
     public static final ToolDefinition MOON_LOCK = ToolDefinition.create(MomotinkerTools.moon_lock);

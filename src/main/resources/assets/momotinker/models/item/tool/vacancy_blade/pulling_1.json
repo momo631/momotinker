@@ -1,0 +1,37 @@
+{
+  "loader": "tconstruct:tool",
+  "parent": "momotinker:item/base/charge_1/vacancy_blade",
+  "textures": {
+    "part_1": "momotinker:item/tool/vacancy_blade/part_1",
+    "part_2": "momotinker:item/tool/vacancy_blade/part_2",
+    "part_3": "momotinker:item/tool/vacancy_blade/part_3",
+    "part_4": "momotinker:item/tool/vacancy_blade/part_4",
+    "part_5": "momotinker:item/tool/vacancy_blade/part_5",
+    "broken_part": "momotinker:item/tool/vacancy_blade/broken_part",
+
+    "large_part_1": "momotinker:item/tool/vacancy_blade/large/charge_1/part_1",
+    "large_part_2": "momotinker:item/tool/vacancy_blade/large/charge_1/part_2",
+    "large_part_3": "momotinker:item/tool/vacancy_blade/large/charge_1/part_3",
+    "large_part_4": "momotinker:item/tool/vacancy_blade/large/charge_1/part_4",
+    "large_part_5": "momotinker:item/tool/vacancy_blade/large/charge_1/part_5",
+    "large_broken_part": "momotinker:item/tool/vacancy_blade/large/charge_1/broken_part"
+  },
+  "modifier_roots": {
+    "small": [
+      "momotinker:item/tool/vacancy_blade/modifiers/"
+    ],
+    "large": [
+      "momotinker:item/tool/vacancy_blade/large/modifiers/",
+      "momotinker:item/tool/vacancy_blade/large/modifiers/charge_1/"
+    ]
+  },
+  "large": true,
+  "large_offset": [18, -18],
+  "parts": [
+    {"name": "part_1", "index": 0, "broken": "broken_part"},
+    {"name": "part_2", "index": 1},
+    {"name": "part_3", "index": 2},
+    {"name": "part_4", "index": 3},
+    {"name": "part_5", "index": 4}
+  ]
+}

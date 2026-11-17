@@ -13,7 +13,7 @@ public class MomotinkerTags {
     public static class Items {
         private static void init() {
         }
-        public static final TagKey<Item> TRIGGER_BLADE = local("trigger_blade");
+        public static final TagKey<Item> VACANCY_BLADE = local("vacancy_blade");
 
         public static final TagKey<Item> FROM_BRILLIANCE = local("frombrilliance");
         public static final TagKey<Item> NEED_KEY_TO_RUIN = local("need_key_to_ruin");

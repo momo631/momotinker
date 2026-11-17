@@ -14,7 +14,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.level.ClipContext;
-import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
@@ -29,6 +28,7 @@ public class StarfallEntity extends Projectile {
     public ToolStack tool;
     public float damage=0;
     public float damagemultiplier=0;
+    private boolean hasAttack = false;
     public StarfallEntity(EntityType<? extends Projectile> p_37248_, Level p_37249_) {
         super(p_37248_, p_37249_);
     }
@@ -76,12 +76,19 @@ public class StarfallEntity extends Projectile {
                 explosionInteraction=Level.ExplosionInteraction.NONE;
                 a=false;
             }
-            Explosion explosion =this.level().explode(this, this.getX(), this.getY(), this.getZ(), 5, a, explosionInteraction);
+            this.level().explode(this, this.getX(), this.getY(), this.getZ(), 5, a, explosionInteraction);
             List<LivingEntity> lis = this.level().getEntitiesOfClass(LivingEntity.class, this.getBoundingBox().inflate(8));
             for (LivingEntity entity : lis) {
                 if (entity != null&&this.getOwner() instanceof Player player&&entity!=this.getOwner()) {
+                    boolean isExtraAttack;
+                    if (!hasAttack) {
+                        isExtraAttack = false;
+                        hasAttack = true;
+                    } else {
+                        isExtraAttack = true;
+                    }
                     entity.invulnerableTime = 0;
-                    AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, entity, ()->1, true, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, this.damagemultiplier,false, true, true,false);
+                    AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, entity, ()->1, isExtraAttack, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, this.damagemultiplier,false, true, true,false);
                 }
             }
         }

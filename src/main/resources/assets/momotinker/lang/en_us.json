@@ -272,8 +272,8 @@
 
   "itemGroup.momotinker.tools": "Momotinker Tools",
 
-  "item.momotinker.trigger_blade": "Trigger Blade",
-  "item.momotinker.trigger_blade.description": "[Two handed weapons]\nA melee weapon with special attack techniques.After accumulating power,it can send out a slash.\nInitial speed increases slash damage.\nPrecision will randomly increase damage",
+  "item.momotinker.vacancy_blade": "Trigger Blade",
+  "item.momotinker.vacancy_blade.description": "[Two handed weapons]\nA melee weapon with special attack techniques.After accumulating power,it can send out a slash.\nInitial speed increases slash damage.\nPrecision will randomly increase damage",
 
   "item.momotinker.divine_punishment_spear": "Divine Punishment Spear",
   "item.momotinker.divine_punishment_spear.description": "[Two handed weapons][From Brilliance]:Lost in the ancient city;\nA single type melee weapon with ultra-high attack speed.After accumulating power, it can sprint briefly.",

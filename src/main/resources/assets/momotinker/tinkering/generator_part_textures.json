@@ -1,86 +1,98 @@
 {
     "parts": [
         {
-            "path": "momotinker:item/tool/trigger_blade/blade",
+            "path": "momotinker:item/tool/vacancy_blade/part_1",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/broken_blade",
+            "path": "momotinker:item/tool/vacancy_blade/broken_part",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/broken_blade",
+            "path": "momotinker:item/tool/vacancy_blade/part_2",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/excitation_device",
+            "path": "momotinker:item/tool/vacancy_blade/part_3",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/tough_handle_1",
+            "path": "momotinker:item/tool/vacancy_blade/part_4",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/tough_handle_2",
+            "path": "momotinker:item/tool/vacancy_blade/part_5",
+            "stat_type": "tconstruct:binding"
+        },
+
+        {
+            "path": "momotinker:item/tool/vacancy_blade/large/part_1",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/blade",
+            "path": "momotinker:item/tool/vacancy_blade/large/broken_part",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/tough_handle_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/part_4",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/tough_handle_2",
-            "stat_type": "tconstruct:binding"
-        },
-        {
-            "path": "momotinker:item/tool/trigger_blade/sheath_body",
+            "path": "momotinker:item/tool/vacancy_blade/large/part_5",
             "stat_type": "tconstruct:binding"
         },
 
 
-
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/sheath_body_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_1/part_1",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/charge_2/sheath_body_2",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_2/part_1",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/charge_2/charge_3/sheath_body_3",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_3/part_1",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/excitation_device_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_1/part_2",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/charge_2/excitation_device_2",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_2/part_2",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/charge_2/charge_3/excitation_device_3",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_3/part_2",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/blade_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_4/part_2",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/charge_2/blade_2",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_1/part_3",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/tough_handle_1_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_2/part_3",
             "stat_type": "tconstruct:binding"
         },
         {
-            "path": "momotinker:item/tool/trigger_blade/large/charge_1/tough_handle_2_1",
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_3/part_3",
+            "stat_type": "tconstruct:binding"
+        },
+        {
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_4/part_3",
+            "stat_type": "tconstruct:binding"
+        },
+        {
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_1/part_4",
+            "stat_type": "tconstruct:binding"
+        },
+        {
+            "path": "momotinker:item/tool/vacancy_blade/large/charge_1/part_5",
             "stat_type": "tconstruct:binding"
         },
 

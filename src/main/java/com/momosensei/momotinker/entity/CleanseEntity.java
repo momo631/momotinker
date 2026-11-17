@@ -33,6 +33,7 @@ public class CleanseEntity extends Projectile {
     public ToolStack tool;
     public float damage=0;
     public int a = 0;
+    private boolean hasAttack = false;
     private static final EntityDataAccessor<Byte> EXPLOSION_POWER = SynchedEntityData.defineId(CleanseEntity.class, EntityDataSerializers.BYTE);
     public CleanseEntity(EntityType<? extends Projectile> p_37248_, Level p_37249_) {
         super(p_37248_, p_37249_);
@@ -154,8 +155,15 @@ public class CleanseEntity extends Projectile {
             List<Mob> lis = this.level().getEntitiesOfClass(Mob.class, this.getBoundingBox().inflate(22));
             for (Mob mob : lis) {
                 if (mob != null&&this.getOwner() instanceof Player player) {
+                    boolean isExtraAttack;
+                    if (!hasAttack) {
+                        isExtraAttack = false;
+                        hasAttack = true;
+                    } else {
+                        isExtraAttack = true;
+                    }
                     mob.invulnerableTime = 0;
-                    AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, mob, ()->1, true, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, 20f,false, true, true,false);
+                    AttackUtil.attackEntity(this.tool, player, InteractionHand.MAIN_HAND, mob, ()->1, isExtraAttack, Util.getSlotType(InteractionHand.MAIN_HAND), this.damage, 20f,false, true, true,false);
                     mob.invulnerableTime = 0;
                 }
             }
