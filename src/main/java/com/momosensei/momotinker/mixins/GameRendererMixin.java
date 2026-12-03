@@ -1,6 +1,7 @@
 package com.momosensei.momotinker.mixins;
 
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.momosensei.momotinker.Items.tool.laevateinn.laevateinn;
 import com.momosensei.momotinker.register.MomotinkerEffects;
 import com.momosensei.momotinker.register.MomotinkerModifiers;
 import com.momosensei.momotinker.test.testa.post.PostEffectPipelines;
@@ -22,6 +23,9 @@ public class GameRendererMixin {
         if (entity instanceof Player player) {
             for (ItemStack stack : player.getInventory().items) {
                 if (ModifierUtil.getModifierLevel(stack, MomotinkerModifiers.origin.getId()) > 0) {
+                    ci.cancel();
+                }
+                if (ModifierUtil.getPersistentInt(stack, laevateinn.laevateinn_stage, 0)==0){
                     ci.cancel();
                 }
             }

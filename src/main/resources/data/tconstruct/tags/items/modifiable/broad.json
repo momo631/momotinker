@@ -1,16 +1,17 @@
 {
-    "replace": false,
-    "values": [
-      "momotinker:vacancy_blade",
-      "momotinker:divine_punishment_spear",
-      "momotinker:entropy_burning_cube",
-      "momotinker:entropy_burning_sword",
-      "momotinker:entropy_burning_riding_spear",
-      "momotinker:entropy_burning_cannon",
-      "momotinker:eclipse_container",
-      "momotinker:chain_sword",
-      "momotinker:pneumatic_sword",
-      "momotinker:nyarlathotep",
-      "momotinker:gungnir"
-    ]
-  }
+  "replace": false,
+  "values": [
+    "momotinker:vacancy_blade",
+    "momotinker:divine_punishment_spear",
+    "momotinker:entropy_burning_cube",
+    "momotinker:entropy_burning_sword",
+    "momotinker:entropy_burning_riding_spear",
+    "momotinker:entropy_burning_cannon",
+    "momotinker:eclipse_container",
+    "momotinker:chain_sword",
+    "momotinker:pneumatic_sword",
+    "momotinker:nyarlathotep",
+    "momotinker:gungnir",
+    "momotinker:laevateinn"
+  ]
+}

@@ -7,7 +7,6 @@ import com.momosensei.momotinker.register.MomotinkerItem;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
@@ -90,7 +89,7 @@ public class twilight_ego extends Item /*implements IAnimatable*/ {
             ItemStack stack = player.getMainHandItem();
             if (!stack.isEmpty()&&stack.is(MomotinkerItem.twilight_ego.get())) {
                 float c = (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE);
-                float d = getCooldownFunctionFloat(player, InteractionHand.MAIN_HAND);
+                float d = getCooldownFunctionFloat(player);
                 float e = c * (0.2f + d * d * 0.8f) * getCriticalFloat(player,getDamageModifier());
                 float f = e * living.getMaxHealth() * 0.01f;
                 if (living.getMaxHealth() < 100) {

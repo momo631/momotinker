@@ -881,6 +881,10 @@
 
   "modifier.momotinker.doomsday": "Dooms Day",
   "modifier.momotinker.doomsday.flavor": "",
-  "modifier.momotinker.doomsday.description": "Ashes to ashes"
+  "modifier.momotinker.doomsday.description": "Ashes to ashes",
+
+  "modifier.momotinker.legendary_sword": "Legendary Sword",
+  "modifier.momotinker.legendary_sword.flavor": "",
+  "modifier.momotinker.legendary_sword.description": ""
 
 }

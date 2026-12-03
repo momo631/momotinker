@@ -16,7 +16,9 @@ public class MomotinkerModifiers {
     public static final StaticModifier<Lethe> lethe=MODIFIERS.register("lethe", Lethe::new);
     public static final StaticModifier<Huangquan> huangquan=MODIFIERS.register("huangquan", Huangquan::new);
     public static final StaticModifier<Red> red=MODIFIERS.register("red", Red::new);
+
     public static final StaticModifier<Firmheart> firmheart=MODIFIERS.register("firmheart", Firmheart::new);
+
     public static final StaticModifier<WildHearts> wildhearts=MODIFIERS.register("wildhearts", WildHearts::new);
     public static final StaticModifier<InfiniteVitality> infinitevitality=MODIFIERS.register("infinitevitality", InfiniteVitality::new);
 
@@ -39,6 +41,7 @@ public class MomotinkerModifiers {
 
     public static final StaticModifier<FallingStars> fallingstars=MODIFIERS.register("fallingstars", FallingStars::new);
     public static final StaticModifier<UnknownReturnee> unknownreturnee=MODIFIERS.register("unknownreturnee", UnknownReturnee::new);
+
     public static final StaticModifier<OverCrystalline> overcrystalline=MODIFIERS.register("overcrystalline", OverCrystalline::new);
     public static final StaticModifier<Crystallization> crystallization=MODIFIERS.register("crystallization", Crystallization::new);
 
@@ -51,36 +54,48 @@ public class MomotinkerModifiers {
     public static final StaticModifier<SuperancientMetalsRealC> superancientmetalsrealc=MODIFIERS.register("superancientmetalsrealc", SuperancientMetalsRealC::new);
 
     public static final StaticModifier<CrimsonQueen> crimsonqueen=MODIFIERS.register("crimsonqueen", CrimsonQueen::new);
-    public static final StaticModifier<Berserk> berserk=MODIFIERS.register("berserk", Berserk::new);
     public static final StaticModifier<Yamato> yamato=MODIFIERS.register("yamato", Yamato::new);
+
+    public static final StaticModifier<Berserk> berserk=MODIFIERS.register("berserk", Berserk::new);
+
     public static final StaticModifier<StarCloudChain> starcloudchain=MODIFIERS.register("starcloudchain", StarCloudChain::new);
     public static final StaticModifier<BreakthroughStars> breakthroughstars=MODIFIERS.register("breakthroughstars", BreakthroughStars::new);
     public static final StaticModifier<CleanseTheWorld> cleansetheworld=MODIFIERS.register("cleansetheworld", CleanseTheWorld::new);
     public static final StaticModifier<ShadowOfDamnation> shadowofdamnation=MODIFIERS.register("shadowofdamnation", ShadowOfDamnation::new);
+
     public static final StaticModifier<DrinkingDemon> drinkingdemon=MODIFIERS.register("drinkingdemon", DrinkingDemon::new);
     public static final StaticModifier<SweetAfterTaste> sweetaftertaste=MODIFIERS.register("sweetaftertaste", SweetAfterTaste::new);
+
     public static final StaticModifier<ExpandedEquipment> expandedequipment=MODIFIERS.register("expandedequipment", ExpandedEquipment::new);
+
     public static final StaticModifier<ProjectionOfSuffering> projectionofsuffering=MODIFIERS.register("projectionofsuffering", ProjectionOfSuffering::new);
     public static final StaticModifier<UltimateDarkness> ultimatedarkness=MODIFIERS.register("ultimatedarkness", UltimateDarkness::new);
+
     public static final StaticModifier<Origin> origin=MODIFIERS.register("origin", Origin::new);
     public static final StaticModifier<Significance> significance=MODIFIERS.register("significance", Significance::new);
     public static final StaticModifier<Blank> blank=MODIFIERS.register("blank", Blank::new);
+
     public static final StaticModifier<FlameBath> flamebath=MODIFIERS.register("flamebath", FlameBath::new);
     public static final StaticModifier<StarfallArrow> starfallarrow=MODIFIERS.register("starfallarrow", StarfallArrow::new);
     public static final StaticModifier<ExplosiveSword> explosivesword=MODIFIERS.register("explosivesword", ExplosiveSword::new);
     public static final StaticModifier<BlessingOfMeteor> blessingofmeteor=MODIFIERS.register("blessingofmeteor", BlessingOfMeteor::new);
+
     public static final StaticModifier<AbyssalResonance> abyssalresonance=MODIFIERS.register("abyssalresonance", AbyssalResonance::new);
     public static final StaticModifier<ThermonuclearZone> thermonuclearzone=MODIFIERS.register("thermonuclearzone", ThermonuclearZone::new);
     public static final StaticModifier<SelfCrystallization> selfcrystallization=MODIFIERS.register("selfcrystallization", SelfCrystallization::new);
     public static final StaticModifier<LifeProgram> lifeprogram=MODIFIERS.register("lifeprogram", LifeProgram::new);
+
     public static final StaticModifier<ShortTermInvestments> shortterminvestments=MODIFIERS.register("shortterminvestments", ShortTermInvestments::new);
     public static final StaticModifier<LongTermInvestments> longterminvestments=MODIFIERS.register("longterminvestments", LongTermInvestments::new);
+
     public static final StaticModifier<PolarizedSpacetime> polarizedspacetime=MODIFIERS.register("polarizedspacetime", PolarizedSpacetime::new);
     public static final StaticModifier<TimeEchoes> timeechoes=MODIFIERS.register("timeechoes", TimeEchoes::new);
+
     public static final StaticModifier<Resonance> resonance=MODIFIERS.register("resonance", Resonance::new);
     public static final StaticModifier<SlimeResonance> slimeresonance=MODIFIERS.register("slimeresonance", SlimeResonance::new);
     public static final StaticModifier<SlimeRhythm> slimerhythm=MODIFIERS.register("slimerhythm", SlimeRhythm::new);
     public static final StaticModifier<SlimeRhythmA> slimerhythma=MODIFIERS.register("slimerhythma", SlimeRhythmA::new);
+
     public static final StaticModifier<RareCrystals> rare_crystals=MODIFIERS.register("rare_crystals", RareCrystals::new);
     public static final StaticModifier<DragonSource> dragon_source=MODIFIERS.register("dragon_source", DragonSource::new);
     public static final StaticModifier<AncientBloodline> ancient_bloodline=MODIFIERS.register("ancient_bloodline", AncientBloodline::new);
@@ -112,5 +127,7 @@ public class MomotinkerModifiers {
     public static final StaticModifier<SwordIncarnon> sword_incarnon=MODIFIERS.register("sword_incarnon", SwordIncarnon::new);
 
     public static final StaticModifier<Doomsday> doomsday=MODIFIERS.register("doomsday", Doomsday::new);
+
+    public static final StaticModifier<LegendarySword> legendary_sword=MODIFIERS.register("legendary_sword", LegendarySword::new);
 
 }

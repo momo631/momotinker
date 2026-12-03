@@ -1,5 +1,6 @@
 package com.momosensei.momotinker.event;
 
+import com.momosensei.momotinker.Items.model.OverlayToolModel;
 import com.momosensei.momotinker.Momotinker;
 import com.momosensei.momotinker.gui.screen.IncarnonScreen;
 import com.momosensei.momotinker.key.key;
@@ -7,15 +8,19 @@ import com.momosensei.momotinker.particle.SlashStrikeParticle;
 import com.momosensei.momotinker.particle.SlashTrailParticle;
 import com.momosensei.momotinker.register.MomotinkerMenus;
 import com.momosensei.momotinker.register.MomotinkerParticles;
+import com.momosensei.momotinker.register.MomotinkerTools;
 import com.momosensei.momotinker.test.testa.model.JsonMeshLoader;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.ModelEvent;
+import net.minecraftforge.client.event.RegisterColorHandlersEvent;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.client.event.RegisterParticleProvidersEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import slimeknights.tconstruct.library.client.model.TinkerItemProperties;
+import slimeknights.tconstruct.library.client.model.tools.ToolModel;
 
 import static com.momosensei.momotinker.register.MomotinkerTools.*;
 
@@ -40,6 +45,7 @@ public class ClientModEvents {
             TinkerItemProperties.registerBrokenProperty(chain_sword.get());
             TinkerItemProperties.registerBrokenProperty(pneumatic_sword.get());
             TinkerItemProperties.registerBrokenProperty(gungnir.get());
+            TinkerItemProperties.registerBrokenProperty(laevateinn.get());
 
             TinkerItemProperties.registerToolProperties(vacancy_blade.get());
             TinkerItemProperties.registerToolProperties(divine_punishment_spear.get());
@@ -53,6 +59,7 @@ public class ClientModEvents {
             TinkerItemProperties.registerToolProperties(chain_sword.get());
             TinkerItemProperties.registerToolProperties(pneumatic_sword.get());
             TinkerItemProperties.registerToolProperties(gungnir.get());
+            TinkerItemProperties.registerToolProperties(laevateinn.get());
             //   TinkerItemProperties.registerToolProperties(aa.get());
         });
     }
@@ -70,6 +77,15 @@ public class ClientModEvents {
     public static void onRegisterProviders(RegisterParticleProvidersEvent event) {
         event.registerSpecial(MomotinkerParticles.SLASH_STRIKE_TYPE.get(), new SlashStrikeParticle.Provider());
         event.registerSpecial(MomotinkerParticles.SLASH_TRAIL_TYPE.get(), new SlashTrailParticle.Provider());
+    }
+    @SubscribeEvent
+    public static void loaders(ModelEvent.RegisterGeometryLoaders e) {
+        e.register("overlay_tool", OverlayToolModel.LOADER);
+    }
+
+    @SubscribeEvent
+    public static void colors(RegisterColorHandlersEvent.Item e) {
+        e.register(ToolModel.COLOR_HANDLER, MomotinkerTools.laevateinn);
     }
 //    @SubscribeEvent
 //    static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {

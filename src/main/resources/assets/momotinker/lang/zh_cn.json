@@ -349,6 +349,8 @@
   "item.momotinker.gungnir_disabled_item": "§o§e召回[冈格尼尔]§r",
   "item.momotinker.gungnir_disabled_item.description": "§o§e持续6秒后将强制召回§r",
 
+  "item.momotinker.laevateinn": "§o[莱万汀]§r",
+  "item.momotinker.laevateinn.description": "\n§o“规则于此集结，逻辑丰碑崩解之时，万业皆殉道”",
 
   "momotinker.tool.tooltip.offhand_hastool": "错误:副手有物品",
 
@@ -888,6 +890,11 @@
 
   "modifier.momotinker.doomsday": "毁灭日",
   "modifier.momotinker.doomsday.flavor": "",
-  "modifier.momotinker.doomsday.description": "尘归尘，土归土"
+  "modifier.momotinker.doomsday.description": "尘归尘，土归土",
+
+  "modifier.momotinker.legendary_sword": "传说之剑",
+  "modifier.momotinker.legendary_sword.flavor": "",
+  "modifier.momotinker.legendary_sword.description": "会根据不同的阶段调整攻击力和攻击速度，对燃烧目标有1.25倍伤害修正，穿透50%的护甲\n该工具的部件1无法通过常规手段更换"
+
 
 }

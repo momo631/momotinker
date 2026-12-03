@@ -2,10 +2,7 @@ package com.momosensei.momotinker.event;
 
 
 import com.momosensei.momotinker.capability.ender.EnderProvider;
-import com.momosensei.momotinker.gui.hud.CensoredHUD;
-import com.momosensei.momotinker.gui.hud.IncarnonHUD;
-import com.momosensei.momotinker.gui.hud.NyarlathotepHUD;
-import com.momosensei.momotinker.gui.hud.ToolsTimeHUD;
+import com.momosensei.momotinker.gui.hud.*;
 import com.momosensei.momotinker.gui.overlay.MomotinkerOverlay;
 import com.momosensei.momotinker.register.MomotinkerEntities;
 import com.momosensei.momotinker.renderer.*;
@@ -39,6 +36,8 @@ public class ModEventListener {
             event.registerAboveAll( "nyarlathotep_cooldown_hud", NyarlathotepHUD.Nyarlathotep_Cooldown_HUD);
             event.registerAboveAll( "incarnon_off_hud", IncarnonHUD.INCARNON_OFF_HUD);
             event.registerAboveAll( "incarnon_on_hud", IncarnonHUD.INCARNON_ON_HUD);
+            event.registerAboveAll( "laevateinn_stage_hud", LaevateinnHUD.Laevateinn_stage_HUD);
+            event.registerAboveAll( "laevateinn_charging_hud", LaevateinnHUD.Laevateinn_charging_HUD);
 
         }
     }

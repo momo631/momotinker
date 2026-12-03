@@ -35,6 +35,8 @@ public class Channel {
         INSTANCE.messageBuilder(NyarlathotepChargingCharge.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(NyarlathotepChargingCharge::new).encoder(NyarlathotepChargingCharge::toByte).consumerMainThread(NyarlathotepChargingCharge::handle).add();
         INSTANCE.messageBuilder(NyarlathotepCooldownCharge.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(NyarlathotepCooldownCharge::new).encoder(NyarlathotepCooldownCharge::toByte).consumerMainThread(NyarlathotepCooldownCharge::handle).add();
         INSTANCE.messageBuilder(IncarnonTimeCharge.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(IncarnonTimeCharge::new).encoder(IncarnonTimeCharge::toByte).consumerMainThread(IncarnonTimeCharge::handle).add();
+        INSTANCE.messageBuilder(LaevateinnChargingCharge.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(LaevateinnChargingCharge::new).encoder(LaevateinnChargingCharge::toByte).consumerMainThread(LaevateinnChargingCharge::handle).add();
+        INSTANCE.messageBuilder(LaevateinnStageCharge.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(LaevateinnStageCharge::new).encoder(LaevateinnStageCharge::toByte).consumerMainThread(LaevateinnStageCharge::handle).add();
 
         INSTANCE.messageBuilder(CoolTimeChargeA.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(CoolTimeChargeA::new).encoder(CoolTimeChargeA::toByte).consumerMainThread(CoolTimeChargeA::handle).add();
         INSTANCE.messageBuilder(CoolTimeChargeB.class,id++, NetworkDirection.PLAY_TO_CLIENT).decoder(CoolTimeChargeB::new).encoder(CoolTimeChargeB::toByte).consumerMainThread(CoolTimeChargeB::handle).add();

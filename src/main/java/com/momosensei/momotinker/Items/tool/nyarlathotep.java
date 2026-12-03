@@ -184,7 +184,7 @@ public class nyarlathotep extends ModifiableItem {
     private void LeftClickBlock(PlayerInteractEvent.LeftClickBlock event) {
         Player player=event.getEntity();
         if (player instanceof ServerPlayer serverPlayer&&player.getMainHandItem().getItem() instanceof nyarlathotep) {
-            float d = getCooldownFunctionFloat(serverPlayer, InteractionHand.MAIN_HAND);
+            float d = getCooldownFunctionFloat(serverPlayer);
             if (d>0.9f) {
                 createNyarlathotep(serverPlayer, 1, 0);
             }
@@ -193,7 +193,7 @@ public class nyarlathotep extends ModifiableItem {
     @Override
     public boolean onLeftClickEntity(ItemStack stack, Player player, Entity target) {
         if (player instanceof ServerPlayer serverPlayer){
-            float d = getCooldownFunctionFloat(serverPlayer, InteractionHand.MAIN_HAND);
+            float d = getCooldownFunctionFloat(serverPlayer);
             if (d>0.9f) {
                 createNyarlathotep(serverPlayer, 1, 0);
             }

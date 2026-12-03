@@ -2,7 +2,6 @@ package com.momosensei.momotinker.network.packet;
 
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.InteractionHand;
 import net.minecraftforge.network.NetworkEvent;
 
 import java.util.function.Supplier;
@@ -30,7 +29,7 @@ public class NyarlathotepPacket {
             supplier.get().enqueueWork(() -> {
                 ServerPlayer player =supplier.get().getSender();
                 if (player !=null&&player.getId()==packet.playerID) {
-                    float d = getCooldownFunctionFloat(player, InteractionHand.MAIN_HAND);
+                    float d = getCooldownFunctionFloat(player);
                     if (d >= 0.9f) {
                         createNyarlathotep(player, 1, 0);
                     }

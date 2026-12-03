@@ -1,0 +1,43 @@
+{
+  "loader": "tconstruct:tool",
+  "parent": "momotinker:item/base/charge_3/laevateinn",
+  "textures": {
+    "part_1": "momotinker:item/tool/laevateinn/blank",
+    "part_2": "momotinker:item/tool/laevateinn/blank",
+    "part_3": "momotinker:item/tool/laevateinn/blank",
+    "part_4": "momotinker:item/tool/laevateinn/blank",
+    "part_5": "momotinker:item/tool/laevateinn/blank",
+    "part_6": "momotinker:item/tool/laevateinn/charge_3/part_6",
+    "broken_part": "momotinker:item/tool/laevateinn/blank",
+    "chain": "momotinker:item/tool/laevateinn/charge_3/chain",
+
+    "large_part_1": "momotinker:item/tool/laevateinn/blank",
+    "large_part_2": "momotinker:item/tool/laevateinn/blank",
+    "large_part_3": "momotinker:item/tool/laevateinn/blank",
+    "large_part_4": "momotinker:item/tool/laevateinn/blank",
+    "large_part_5": "momotinker:item/tool/laevateinn/blank",
+    "large_part_6": "momotinker:item/tool/laevateinn/large/charge_3/part_6",
+    "large_broken_part": "momotinker:item/tool/laevateinn/blank",
+    "large_chain": "momotinker:item/tool/laevateinn/large/charge_3/chain"
+  },
+  "modifier_roots": {
+    "small": [
+      "momotinker:item/tool/laevateinn/modifiers/"
+    ],
+    "large": [
+      "momotinker:item/tool/laevateinn/large/modifiers/",
+      "momotinker:item/tool/laevateinn/large/modifiers/charge_3/"
+    ]
+  },
+  "large": true,
+  "large_offset": [16, -15.75],
+  "parts": [
+    {"name": "part_1", "index": 0, "broken": "broken_part"},
+    {"name": "part_2", "index": 1},
+    {"name": "part_3", "index": 2},
+    {"name": "part_4", "index": 3},
+    {"name": "part_5", "index": 4},
+    {"name": "part_6", "index": 5},
+    {"name": "chain"}
+  ]
+}

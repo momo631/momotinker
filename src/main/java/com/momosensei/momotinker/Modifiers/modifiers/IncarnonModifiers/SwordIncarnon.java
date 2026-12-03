@@ -123,7 +123,7 @@ public class SwordIncarnon extends IncarnonModifier {
     public void OnLivingAttack(LivingAttackEvent event) {
         if (event.getSource().getEntity() instanceof Player player && event.getEntity() != null && isToolStack(player.getMainHandItem())&&getMainhandModifierlevel(player, this.getId())>0) {
             ModDataNBT data = ToolStack.from(player.getMainHandItem()).getPersistentData();
-            int a = (int) Math.floor(getCooldownFunctionFloat(player, InteractionHand.MAIN_HAND)*6+4);
+            int a = (int) Math.floor(getCooldownFunctionFloat(player)*6+4);
             if (data.getInt(incarnon_phase)>=1&&data.getFloat(incarnon_energy)<this.incarnon_energy_max&&!data.getBoolean(is_incarnon)){
                 data.putFloat(incarnon_energy,data.getFloat(incarnon_energy)+a);
             }

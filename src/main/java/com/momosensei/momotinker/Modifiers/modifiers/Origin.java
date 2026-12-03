@@ -44,7 +44,7 @@ public class Origin extends momomodifier {
                     a.setHealth(a.getMaxHealth());
                 }
                 setCachedValue(a.getAttribute(Attributes.MAX_HEALTH),a.getAttributeValue(Attributes.MAX_HEALTH)*(1f-0.2f*c));
-                reflectionPenetratingDamage(a,player, attackDamage(ToolStack.from(player.getMainHandItem()), player, InteractionHand.MAIN_HAND, a, ()->1, true, EquipmentSlot.MAINHAND, 1f));
+                reflectionPenetratingDamage(a,player, attackDamage(ToolStack.from(player.getMainHandItem()), player, a, ()->1, true, 1f));
                 if (a.getHealth()<0){
                     a.onRemovedFromWorld();
                     a.remove(Entity.RemovalReason.KILLED);

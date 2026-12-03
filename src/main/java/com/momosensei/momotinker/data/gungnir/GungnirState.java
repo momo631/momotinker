@@ -14,7 +14,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -63,7 +62,7 @@ public final class GungnirState {
             Player player = sl.getServer().getPlayerList().getPlayer(ownerId);
             if (momomodifier.isToolStack(stack) && player != null) {
                 ToolStack tool = ToolStack.from(stack);
-                float a = attackDamage(tool, player, InteractionHand.MAIN_HAND, entity, () -> 1, true, EquipmentSlot.MAINHAND, 1f);
+                float a = attackDamage(tool, player, entity, () -> 1, true, 1f);
                 setGungnirDamageNbt(entity, a+1);
             }
             if (!entity.level().isClientSide) {

@@ -413,6 +413,10 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
         return entity.getMainHandItem().is(item);
     }
 
+    public static boolean getOffHandTool(LivingEntity entity, Item item) {
+        return entity.getOffhandItem().is(item);
+    }
+
     public static ItemStack createNewTool(ItemStack stack, Item item, ToolDefinition definition) {
         ToolStack tool = ToolStack.from(stack);
         ItemStack itemStack = ToolStack.createTool(item, definition, tool.getMaterials()).createStack();

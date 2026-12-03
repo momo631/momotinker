@@ -315,7 +315,7 @@ public class AttackUtil {
             return target.hurt(attacker.damageSources().mobAttack(attacker), damage);
         }
     }
-    public static float attackDamage(IToolStackView tool, LivingEntity attackerLiving, InteractionHand hand, Entity targetEntity, DoubleSupplier cooldownFunction, boolean isExtraAttack, EquipmentSlot sourceSlot, float DamageMultiplier) {
+    public static float attackDamage(IToolStackView tool, LivingEntity attackerLiving, Entity targetEntity, DoubleSupplier cooldownFunction, boolean isExtraAttack, float DamageMultiplier) {
         float damage = 0;
         if (tool.isBroken() || !tool.hasTag(TinkerTags.Items.MELEE)) {
             return damage;
@@ -399,14 +399,14 @@ public class AttackUtil {
         }
     }
 
-    public static float getCooldownFunctionFloat(Player player, InteractionHand hand){
-        return (float) getCooldownFunction(player,hand).getAsDouble();
+    public static float getCooldownFunctionFloat(Player player){
+        return (float) getCooldownFunction(player).getAsDouble();
     }
-    public static DoubleSupplier getCooldownFunction(Player player, InteractionHand hand) {
+    public static DoubleSupplier getCooldownFunction(Player player) {
         return () -> player.getAttackStrengthScale(0.5f);
     }
     public static float getCriticalFloat(Player player,float damageModifier){
-        float d = getCooldownFunctionFloat(player, InteractionHand.MAIN_HAND);
+        float d = getCooldownFunctionFloat(player);
         boolean fullyCharged = (0.2f + d * d * 0.8f) > 0.9f;
         boolean isCritical = fullyCharged && player.fallDistance > 0.0F && !player.onGround() && !player.onClimbable() && !player.isInWater() && !player.hasEffect(MobEffects.BLINDNESS) && !player.isPassenger() && !player.isSprinting();
         if (isCritical){
