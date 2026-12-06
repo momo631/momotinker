@@ -1,0 +1,15 @@
+{
+  "name": "minecraft:chests/desert_pyramid",
+  "pools": [
+    {
+      "name": "main",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "momotinker:scorching_fragments",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

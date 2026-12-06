@@ -1,0 +1,15 @@
+{
+  "name": "minecraft:archaeology/desert_well",
+  "pools": [
+    {
+      "name": "main",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "momotinker:scorching_fragments",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -129,5 +129,6 @@ public class MomotinkerModifiers {
     public static final StaticModifier<Doomsday> doomsday=MODIFIERS.register("doomsday", Doomsday::new);
 
     public static final StaticModifier<LegendarySword> legendary_sword=MODIFIERS.register("legendary_sword", LegendarySword::new);
+    public static final StaticModifier<ScorchingSword> scorching_sword=MODIFIERS.register("scorching_sword", ScorchingSword::new);
 
 }

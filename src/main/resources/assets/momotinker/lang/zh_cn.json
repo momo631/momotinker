@@ -102,6 +102,7 @@
   "recipe.momotinker.part_swapping.slot_position_error": "无法使用更多输入槽",
   "recipe.momotinker.part_swapping.parts_error": "不存在该类型的可替换部件",
   "recipe.momotinker.modifier.temporarily_invalid": "该特性当前暂时失效",
+  "recipe.momotinker.modifier.scorching_sword": "该特性与[传说之剑]互斥",
 
   "stat.tconstruct.slot.prefix.mystery": "奥秘槽:",
   "stat.tconstruct.slot.display.mystery": "奥秘",
@@ -272,6 +273,10 @@
   "item.momotinker.tooltip.revelation_fruit1": "某个知识的聚合体，无法用于果腹，却能使人顿悟",
   "item.momotinker.tooltip.revelation_fruit2": "使用后对强化",
   "item.momotinker.tooltip.revelation_fruit3": "的揭示到达下一阶段",
+
+  "item.momotinker.scorching_fragments": "§o[灼热的碎片]§",
+  "item.momotinker.tooltip.scorching_fragments1": "它是在这样的废墟之中，等待终结的存在所挥动的剑的碎片，一片力量全部处于休眠之中的残滓",
+  "item.momotinker.tooltip.scorching_fragments2": "在可疑的沙子或沙漠神殿中寻找",
 
 
   "itemGroup.momotinker.tools": "墨工坊模组-工具",
@@ -898,7 +903,12 @@
 
   "modifier.momotinker.legendary_sword": "传说之剑",
   "modifier.momotinker.legendary_sword.flavor": "跟你和我讲过的一样，与传说中一样，真的很酷的剑",
-  "modifier.momotinker.legendary_sword.description": "会根据不同的阶段调整攻击力和攻击速度，对燃烧目标有1.5倍伤害修正，穿透50%的护甲\n该工具的部件1无法通过常规手段更换"
+  "modifier.momotinker.legendary_sword.description": "会根据不同的阶段调整攻击力和攻击速度，对燃烧目标有1.5倍伤害修正，穿透50%的护甲\n该工具的部件1无法通过常规手段更换",
+
+  "modifier.momotinker.scorching_sword": "灼热之剑",
+  "modifier.momotinker.scorching_sword.flavor": "锟斤拷锟斤拷锟斤拷烫烫烫烫烫",
+  "modifier.momotinker.scorching_sword.description": "攻击引燃目标，每等级对燃烧的目标格外造成10%的附加火焰伤害，武器损坏后更难修复，但是可以使用[灼热的碎片]进行修复",
+  "modifier.momotinker.tooltip.scorching_sword1": "尝试用流体材料浇筑使其变为传说之剑(该行为不可逆)"
 
 
 }

@@ -1,0 +1,8 @@
+{
+  "type": "tconstruct:modifier_repair",
+  "modifier": "momotinker:scorching_sword",
+  "ingredient": {
+    "item": "momotinker:scorching_fragments"
+  },
+  "repair_amount": 1800
+}

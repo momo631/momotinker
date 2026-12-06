@@ -8,8 +8,7 @@ import net.minecraftforge.registries.RegisterEvent;
 import slimeknights.mantle.recipe.helper.LoadableRecipeSerializer;
 import slimeknights.tconstruct.library.recipe.TinkerRecipeTypes;
 
-/** Automatic MOD-bus registration; no changes to the mod constructor or TCon sources needed. */
-@Mod.EventBusSubscriber(modid = "momotinker", bus = Mod.EventBusSubscriber.Bus.MOD)
+@Mod.EventBusSubscriber(modid = Momotinker.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public final class NbtCastingRecipes {
     private NbtCastingRecipes() {}
 

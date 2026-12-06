@@ -102,6 +102,7 @@
   "recipe.momotinker.part_swapping.slot_position_error": "Unable to use more input slots",
   "recipe.momotinker.part_swapping.parts_error": "There are no replaceable components of this type available",
   "recipe.momotinker.modifier.temporarily_invalid": "This feature is currently temporarily unavailable",
+  "recipe.momotinker.modifier.scorching_sword": "This feature is mutually exclusive with [Legendary Sword]",
 
   "stat.tconstruct.slot.prefix.mystery": "Mystery:",
   "stat.tconstruct.slot.display.mystery": "Mystery",
@@ -272,6 +273,10 @@
   "item.momotinker.tooltip.revelation_fruit1": "",
   "item.momotinker.tooltip.revelation_fruit2": "",
   "item.momotinker.tooltip.revelation_fruit3": "",
+
+  "item.momotinker.scorching_fragments": "§o[Scorching Fragments]§",
+  "item.momotinker.tooltip.scorching_fragments1": "It is the fragment of a blade wielded by the existence awaiting its end amidst such ruins—a husk of power entirely in slumber",
+  "item.momotinker.tooltip.scorching_fragments2": "Search for 'Suspicious Sand' or 'Desert Pyramid'",
 
 
   "itemGroup.momotinker.tools": "Momotinker Tools",
@@ -892,6 +897,12 @@
 
   "modifier.momotinker.legendary_sword": "Legendary Sword",
   "modifier.momotinker.legendary_sword.flavor": "Just like what you and I told you, just like in the legend, it's really a cool sword",
-  "modifier.momotinker.legendary_sword.description": "Will adjust attack power and speed according to the stage, with 1.5 times damage correction for burning targets, penetrating 50% of armor\nComponent 1 of this tool cannot be replaced by conventional means"
+  "modifier.momotinker.legendary_sword.description": "Will adjust attack power and speed according to the stage, with 1.5 times damage correction for burning targets, penetrating 50% of armor\nComponent 1 of this tool cannot be replaced by conventional means",
+
+  "modifier.momotinker.scorching_sword": "Scorching Sword",
+  "modifier.momotinker.scorching_sword.flavor": "scald scald scald scald scald",
+  "modifier.momotinker.scorching_sword.description": "Attack and ignite the target, dealing an additional 10% damage to the burning target at each level. Once the weapon is damaged, it is more difficult to repair, but can be repaired using [Scorching Fragments]",
+  "modifier.momotinker.tooltip.scorching_sword1": "Attempt to pour fluid material to turn it into a legendary sword (this action is irreversible)"
+
 
 }

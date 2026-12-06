@@ -1,0 +1,36 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 2
+    },
+    {
+      "item": "momotinker:scorching_fragments",
+      "amount_needed": 1
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 2
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "amount_needed": 8
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "amount_needed": 8
+    }
+  ],
+  "level": {
+    "max": 5
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable/melee"
+  },
+  "result": "momotinker:scorching_sword",
+  "slots": {
+    "upgrades": 1
+  }
+}

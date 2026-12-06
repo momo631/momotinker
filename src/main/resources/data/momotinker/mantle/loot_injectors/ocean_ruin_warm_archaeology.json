@@ -1,0 +1,15 @@
+{
+  "name": "minecraft:archaeology/ocean_ruin_warm",
+  "pools": [
+    {
+      "name": "main",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "momotinker:scorching_fragments",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
