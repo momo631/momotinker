@@ -11,14 +11,22 @@
     "MixinModifierRecipe",
     "PartBuilderToolRecycleMixin",
     "PlayerAttackMixin",
-    "SweepWeaponAttackMixin"
+    "SweepWeaponAttackMixin",
+    "TailPartSwappingMixin",
+    "traits.TemporaryPartTraitsMaterialModuleMixin",
+    "traits.TemporaryPartTraitsMaterialStatsMixin",
+    "traits.TemporaryPartTraitsToolStackMixin"
   ],
   "client": [
+    "BookHiddenToolsMixin",
     "GameRendererMixin",
     "LaevateinnLayerLightMixin",
     "LivingEntityRendererMixin",
     "MaterialOverrideHandlerMixin",
-    "MixinLevelRenderer"
+    "MixinLevelRenderer",
+    "ToolCastingFluidLookupMixin",
+    "traits.TemporaryPartTraitsPanelMixin",
+    "traits.TemporaryPartTraitsTooltipMixin"
   ],
   "server": [
   ],

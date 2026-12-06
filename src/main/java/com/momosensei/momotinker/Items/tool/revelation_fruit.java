@@ -2,7 +2,7 @@ package com.momosensei.momotinker.Items.tool;
 
 
 import com.momosensei.momotinker.Momotinker;
-import com.momosensei.momotinker.util.RandomRecipeManager;
+import com.momosensei.momotinker.recipe.RandomRecipeManager;
 import net.minecraft.ChatFormatting;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;

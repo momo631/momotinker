@@ -1,7 +1,7 @@
 package com.momosensei.momotinker.mixins;
 
 
-import com.momosensei.momotinker.Items.tool.laevateinn.LaevateinnDynamicLight;
+import com.momosensei.momotinker.renderer.model.LaevateinnDynamicLight;
 import com.momosensei.momotinker.test.testa.post.PostEffectPipelines;
 import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.core.BlockPos;

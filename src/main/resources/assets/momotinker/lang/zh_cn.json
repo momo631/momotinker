@@ -98,6 +98,10 @@
   "recipe.momotinker.modifier.gainsalone": "[只身向财]需要[尽掠之罪]作为前置且与其他[侵蚀我心，大罪共鸣]强化互斥",
   "recipe.momotinker.modifier.compassionateeverything": "[悲悼众生]需要[尽哀之罪]作为前置且与其他[侵蚀我心，大罪共鸣]强化互斥",
   "recipe.momotinker.modifier.key_to_ruin": "揭示§k??????§r的存在需为虚无",
+  "recipe.momotinker.part_swapping.too_few_slots": "工匠站槽位不足，无法替换工具部件",
+  "recipe.momotinker.part_swapping.slot_position_error": "无法使用更多输入槽",
+  "recipe.momotinker.part_swapping.parts_error": "不存在该类型的可替换部件",
+  "recipe.momotinker.modifier.temporarily_invalid": "该特性当前暂时失效",
 
   "stat.tconstruct.slot.prefix.mystery": "奥秘槽:",
   "stat.tconstruct.slot.display.mystery": "奥秘",
@@ -350,7 +354,7 @@
   "item.momotinker.gungnir_disabled_item.description": "§o§e持续6秒后将强制召回§r",
 
   "item.momotinker.laevateinn": "§o[莱万汀]§r",
-  "item.momotinker.laevateinn.description": "\n§o“规则于此集结，逻辑丰碑崩解之时，万业皆殉道”",
+  "item.momotinker.laevateinn.description": "[主手武器]\n左侧充能完全后右键进入强化状态，时间耗尽后攻击以强化一次，最高可强化三次，每强化一次将获得一些能力",
 
   "momotinker.tool.tooltip.offhand_hastool": "错误:副手有物品",
 
@@ -893,8 +897,8 @@
   "modifier.momotinker.doomsday.description": "尘归尘，土归土",
 
   "modifier.momotinker.legendary_sword": "传说之剑",
-  "modifier.momotinker.legendary_sword.flavor": "",
-  "modifier.momotinker.legendary_sword.description": "会根据不同的阶段调整攻击力和攻击速度，对燃烧目标有1.25倍伤害修正，穿透50%的护甲\n该工具的部件1无法通过常规手段更换"
+  "modifier.momotinker.legendary_sword.flavor": "跟你和我讲过的一样，与传说中一样，真的很酷的剑",
+  "modifier.momotinker.legendary_sword.description": "会根据不同的阶段调整攻击力和攻击速度，对燃烧目标有1.5倍伤害修正，穿透50%的护甲\n该工具的部件1无法通过常规手段更换"
 
 
 }

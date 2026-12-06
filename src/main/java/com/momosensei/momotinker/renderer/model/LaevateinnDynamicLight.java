@@ -1,5 +1,6 @@
-package com.momosensei.momotinker.Items.tool.laevateinn;
+package com.momosensei.momotinker.renderer.model;
 
+import com.momosensei.momotinker.Items.tool.laevateinn.laevateinn;
 import com.momosensei.momotinker.Momotinker;
 import com.momosensei.momotinker.register.MomotinkerTools;
 import it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap;

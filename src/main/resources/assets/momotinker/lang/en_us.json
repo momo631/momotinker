@@ -98,6 +98,10 @@
   "recipe.momotinker.modifier.gainsalone": "[Gains Alone] needs to use [Over weighting wealth sin] as a prerequisite and strengthen mutual exclusion with other [Resonance of major sin]",
   "recipe.momotinker.modifier.compassionateeverything": "[Compassionate Everything] needs to use [Over sad sin] as a prerequisite and strengthen mutual exclusion with other [Resonance of major sin]",
   "recipe.momotinker.modifier.key_to_ruin": "The existence of the §k??????§r needs to be nothingness",
+  "recipe.momotinker.part_swapping.too_few_slots": "Table is too small to swap parts on this tool",
+  "recipe.momotinker.part_swapping.slot_position_error": "Unable to use more input slots",
+  "recipe.momotinker.part_swapping.parts_error": "There are no replaceable components of this type available",
+  "recipe.momotinker.modifier.temporarily_invalid": "This feature is currently temporarily unavailable",
 
   "stat.tconstruct.slot.prefix.mystery": "Mystery:",
   "stat.tconstruct.slot.display.mystery": "Mystery",
@@ -342,6 +346,9 @@
   "item.momotinker.gungnir.description": "Right click to directly hit a single creature pointed to by the pointer and switch it to standby mode, which records damage and pays extra when returning\n§o'The rules are gathered here, and when the monument of logic collapses, all industries will be martyred'",
   "item.momotinker.gungnir_disabled_item": "§o§eRecall[Gungnir]§r",
   "item.momotinker.gungnir_disabled_item.description": "§o§eMandatory recall after 6 seconds§r",
+
+  "item.momotinker.laevateinn": "§o[Laevateinn]§r",
+  "item.momotinker.laevateinn.description": "[Main hand weapon]\nAfter the left side is fully charged, right-click to enter the strengthening state. After the time is exhausted, attack to strengthen up to three times. Each time you strengthen, you will gain some abilities",
 
   "momotinker.tool.tooltip.offhand_hastool": "Error: The deputy has items",
 
@@ -884,7 +891,7 @@
   "modifier.momotinker.doomsday.description": "Ashes to ashes",
 
   "modifier.momotinker.legendary_sword": "Legendary Sword",
-  "modifier.momotinker.legendary_sword.flavor": "",
-  "modifier.momotinker.legendary_sword.description": ""
+  "modifier.momotinker.legendary_sword.flavor": "Just like what you and I told you, just like in the legend, it's really a cool sword",
+  "modifier.momotinker.legendary_sword.description": "Will adjust attack power and speed according to the stage, with 1.5 times damage correction for burning targets, penetrating 50% of armor\nComponent 1 of this tool cannot be replaced by conventional means"
 
 }

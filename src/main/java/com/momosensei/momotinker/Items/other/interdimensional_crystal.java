@@ -21,8 +21,8 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 
-import static com.momosensei.momotinker.event.LivingEvents.meteor_nucleus_amount;
-import static com.momosensei.momotinker.event.LivingEvents.meteor_nucleus_unlock;
+import static com.momosensei.momotinker.event.common.LivingEvents.meteor_nucleus_amount;
+import static com.momosensei.momotinker.event.common.LivingEvents.meteor_nucleus_unlock;
 
 public class interdimensional_crystal extends Item {
     public interdimensional_crystal(Properties properties) {

@@ -1,6 +1,6 @@
 package com.momosensei.momotinker.network.packet.HudCharge;
 
-import com.momosensei.momotinker.gui.hudhelder.NyarlathotepDrawTime;
+import com.momosensei.momotinker.gui.hud.state.NyarlathotepDrawTime;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraftforge.network.NetworkEvent;
 

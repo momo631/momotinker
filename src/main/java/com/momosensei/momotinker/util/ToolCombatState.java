@@ -25,8 +25,8 @@ public final class ToolCombatState {
     public static boolean onInventoryTick(IToolStackView tool, ResourceLocation timerKey,
                                           Entity entity, int durationSeconds) {
         if (!(entity instanceof ServerPlayer player)) return false;
-        boolean held = isSameTool(player.getMainHandItem(), tool, timerKey)
-                || isSameTool(player.getOffhandItem(), tool, timerKey);
+        boolean held = player.getMainHandItem().is(tool.getItem())
+                || player.getOffhandItem().is(tool.getItem());
         return new ToolCombatState(timerKey, durationSeconds)
                 .tick(tool.getPersistentData(), entity.tickCount, held);
     }
@@ -52,13 +52,6 @@ public final class ToolCombatState {
         if (stack.isEmpty() || !stack.is(tool.getItem())) return false;
         ToolStack.from(stack).getPersistentData().putInt(key, durationSeconds);
         return true;
-    }
-
-    private static boolean isSameTool(ItemStack stack, IToolStackView tool, ResourceLocation timerKey) {
-        if (stack.isEmpty() || !stack.is(tool.getItem())) return false;
-        ModDataNBT heldData = ToolStack.from(stack).getPersistentData();
-        return heldData.get(timerKey, (heldTag, ignored) ->
-                tool.getPersistentData().get(timerKey, (toolTag, name) -> heldTag == toolTag));
     }
 
     public boolean tick(ModDataNBT data, int holderTickCount) {

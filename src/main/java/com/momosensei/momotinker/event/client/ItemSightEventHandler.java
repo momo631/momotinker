@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.event;
+package com.momosensei.momotinker.event.client;
 
 import com.momosensei.momotinker.network.Channel;
 import com.momosensei.momotinker.network.packet.TriggerDamagePacket;

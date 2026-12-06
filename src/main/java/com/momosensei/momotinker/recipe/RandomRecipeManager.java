@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.util;
+package com.momosensei.momotinker.recipe;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;

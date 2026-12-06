@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.gui.hudhelder;
+package com.momosensei.momotinker.gui.hud.state;
 
 public record LaevateinnDrawTime() {
     public static float stage;

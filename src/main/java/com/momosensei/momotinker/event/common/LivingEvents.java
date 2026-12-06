@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.event;
+package com.momosensei.momotinker.event.common;
 
 
 import com.momosensei.momotinker.Momotinker;

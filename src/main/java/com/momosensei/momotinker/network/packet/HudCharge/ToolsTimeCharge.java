@@ -5,7 +5,7 @@ import net.minecraftforge.network.NetworkEvent;
 
 import java.util.function.Supplier;
 
-import static com.momosensei.momotinker.gui.hudhelder.ToolsTimeDrawTime.setPercentage;
+import static com.momosensei.momotinker.gui.hud.state.ToolsTimeDrawTime.setPercentage;
 
 
 public class ToolsTimeCharge {

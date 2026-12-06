@@ -3,7 +3,7 @@ package com.momosensei.momotinker.gui.hud;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.momosensei.momotinker.Momotinker;
-import com.momosensei.momotinker.gui.hudhelder.LaevateinnDrawTime;
+import com.momosensei.momotinker.gui.hud.state.LaevateinnDrawTime;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.resources.ResourceLocation;

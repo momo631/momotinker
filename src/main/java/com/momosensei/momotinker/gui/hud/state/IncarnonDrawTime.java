@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.gui.hudhelder;
+package com.momosensei.momotinker.gui.hud.state;
 
 public class IncarnonDrawTime {
     public static float percentage;

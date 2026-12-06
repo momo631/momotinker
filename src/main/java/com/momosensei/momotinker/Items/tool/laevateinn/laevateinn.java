@@ -44,6 +44,7 @@ import slimeknights.tconstruct.library.tools.nbt.IToolStackView;
 import slimeknights.tconstruct.library.tools.nbt.ModDataNBT;
 import slimeknights.tconstruct.library.tools.nbt.ToolStack;
 import slimeknights.tconstruct.library.tools.stat.ToolStats;
+import slimeknights.tconstruct.library.utils.Util;
 
 import java.util.Iterator;
 import java.util.List;
@@ -70,13 +71,22 @@ public class laevateinn extends ModifiableItem {
 
     private record HudSyncState(int chargingAmount, boolean chargingUsage, int stageAmount) {}
 
-    private void syncHudIfChanged(ServerPlayer player, ModDataNBT data) {
+    private void syncHudIfChanged(ServerPlayer player) {
+        ItemStack source = player.getMainHandItem();
+        if (!source.is(this)) {
+            if (lastHudStates.remove(player) != null) {
+                Channel.sendToPlayer(new LaevateinnChargingCharge(0, false), player);
+                Channel.sendToPlayer(new LaevateinnStageCharge(0), player);
+            }
+            return;
+        }
+        ModDataNBT data = ToolStack.from(source).getPersistentData();
         float chargingPerc = Mth.clamp(data.getFloat(laevateinn_charging) / 400, 0, 1);
         boolean chargingUsage = data.getBoolean(laevateinn_charging_usage);
         int chargingAmount = Mth.clamp((int) (chargingPerc * 11), 0, 11);
 
-        int stagePerc = Mth.clamp((3 - data.getInt(laevateinn_stage)) / 3, 0, 1);
-        int stageAmount = Mth.clamp(stagePerc * 3, 0, 3);
+        int stageAmount = Mth.clamp(3 - data.getInt(laevateinn_stage), 0, 3);
+        float stagePerc = stageAmount / 3f;
 
         HudSyncState previous = lastHudStates.get(player);
 
@@ -201,30 +211,35 @@ public class laevateinn extends ModifiableItem {
         ModDataNBT data = tool.getPersistentData();
         ToolCombatState.onInventoryTick(tool, combat_status, entity, 20);
         if (entity instanceof ServerPlayer player) {
+            syncHudIfChanged(player);
             boolean in_combat = data.getInt(combat_status) > 0;
             float charging = data.getFloat(laevateinn_charging);
             boolean charging_usage = data.getBoolean(laevateinn_charging_usage);
             int stage = data.getInt(laevateinn_stage);
             if (stage == 0 && player.tickCount % 20 == 0) {
-                List<LivingEntity> ls0 = player.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(8));
+                List<LivingEntity> ls0 = player.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(10));
                 for (LivingEntity living : ls0) {
                     if (living != null && living != player) {
-                        double length = entity.position().subtract(player.position()).length() + 1;
-                        int i = (int) Mth.clamp(Math.floor(7 * (7 / length)) * 10, 0, 300);
+                        double length = living.position().subtract(player.position()).length() + 1;
+                        int i = (int) Mth.clamp(Math.floor(4 * (10 / length)) * 10, 40, 300);
                         living.setRemainingFireTicks(i);
-                        float damageMultiplier = (float) Mth.clamp(1 - (length / 7), 0, 1);
-                        float damage = AttackUtil.attackDamage(tool, player, living, () -> 1, true, damageMultiplier);
-                        living.hurt(LegacyDamageSource.playerAttack(player).setFire().setBypassArmor(), damage + 1);
+                        float damageMultiplier = (float) Mth.clamp(1 - (length / 10), 0.1f, 1f);
+                        float damage = tool.getStats().get(ToolStats.ATTACK_DAMAGE)+1;
+                        AttackUtil.attackEntity(tool, player, InteractionHand.MAIN_HAND, living, ()->1, true, Util.getSlotType(InteractionHand.MAIN_HAND), damage, damageMultiplier,false, true, true,false);
                     }
                 }
                 player.setRemainingFireTicks(300);
-                player.hurt(LegacyDamageSource.any(player.level().damageSources().onFire()).setFire().setBypassArmor().setBypassMagic().setBypassInvulnerableTime(), player.getMaxHealth() * 0.1f);
+                player.hurt(new LegacyDamageSource(player.level.damageSources().onFire()).setBypassArmor().setBypassMagic().setBypassInvulnerableTime(), player.getMaxHealth() * 0.2f);
             }
             if (in_combat) {
                 if (charging < 400 && !charging_usage) {
                     data.putFloat(laevateinn_charging, charging + 1);
                 } else if (charging > 0 && charging_usage) {
-                    data.putFloat(laevateinn_charging, charging - 5);
+                    if (stage==0) {
+                        data.putFloat(laevateinn_charging, charging - 2);
+                    }else {
+                        data.putFloat(laevateinn_charging, charging - 5);
+                    }
                 }
                 if (charging == 0 && stage == 0) {
                     data.putBoolean(laevateinn_charging_usage, false);
@@ -243,35 +258,84 @@ public class laevateinn extends ModifiableItem {
             if (stage < 0) {
                 data.putInt(laevateinn_stage, 0);
             }
-            syncHudIfChanged(player, data);
+
+//            TemporaryPartTraits.update(
+//                    tool,
+//                    laevateinn_stage,
+//                    (value, partIndex, originalTrait) -> {
+//                        value = stage;
+//                        int originalLevel = originalTrait.getLevel();
+//                        switch ((int) value) {
+//                            case 0 -> {
+//                                return switch (partIndex + 1) {
+//                                    case 1 -> originalLevel * 8;
+//                                    case 2, 3 -> originalLevel * 2;
+//                                    default -> 0;
+//                                };
+//                            }
+//                            case 1 -> {
+//                                return switch (partIndex + 1) {
+//                                    case 1 -> originalLevel * 4;
+//                                    case 2, 3, 4 -> -1;
+//                                    default -> 0;
+//                                };
+//                            }
+//                            case 2 -> {
+//                                return switch (partIndex + 1) {
+//                                    case 1 -> originalLevel * 2;
+//                                    case 2, 3, 4, 5 -> -1;
+//                                    default -> 0;
+//                                };
+//                            }
+//                            default -> {
+//                                return -1;
+//                            }
+//                        }
+//                    }
+//            );
         }
     }
 
-
+    @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
-        ToolStack tool = ToolStack.from(stack);
+        if (!checkOffHand(player) || ToolStack.from(stack).isBroken()) {
+            return InteractionResultHolder.fail(stack);
+        }
         player.startUsingItem(hand);
-        if (!checkOffHand(player)){
-            return InteractionResultHolder.fail(stack);
-        }
-        if (tool.isBroken()){
-            return InteractionResultHolder.fail(stack);
-        }
-        if (!tool.isBroken()) {
-            return InteractionResultHolder.pass(stack);
-        }
         return InteractionResultHolder.consume(stack);
+    }
+
+    @Override
+    public boolean canContinueUsing(ItemStack oldStack, ItemStack newStack) {
+        return oldStack == newStack && !newStack.isEmpty() && super.canContinueUsing(oldStack, newStack);
+    }
+
+    @Override
+    public boolean onDroppedByPlayer(ItemStack stack, Player player) {
+        boolean allowed = super.onDroppedByPlayer(stack, player);
+        if (allowed && player.isUsingItem() && player.getUseItem() == stack) {
+            player.stopUsingItem();
+        }
+        return allowed;
     }
     @Override
     public @NotNull ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity living) {
+        ItemStack held = living.getItemInHand(living.getUsedItemHand());
+        if (stack.isEmpty() || held != stack) {
+            return held;
+        }
         ItemStack retval = super.finishUsingItem(stack, level, living);
-        ToolStack tool = ToolStack.from(stack);
-        ModDataNBT data = tool.getPersistentData();
-        if (tool.getPersistentData().getFloat(laevateinn_charging)!=400) return retval;
-        data.putBoolean(laevateinn_charging_usage,true);
-        if (living instanceof ServerPlayer player) {
-            syncHudIfChanged(player, data);
+        if (!level.isClientSide) {
+            ToolStack tool = ToolStack.from(stack);
+            ModDataNBT data = tool.getPersistentData();
+            if (data.getFloat(laevateinn_charging) == 400
+                    ||(data.getFloat(laevateinn_charging) >= 200&&data.getInt(laevateinn_stage)==0)) {
+                data.putBoolean(laevateinn_charging_usage, true);
+            }
+            if (living instanceof ServerPlayer player) {
+                syncHudIfChanged(player);
+            }
         }
         return retval;
     }

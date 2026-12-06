@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.gui.hudhelder;
+package com.momosensei.momotinker.gui.hud.state;
 
 public class ToolsTimeDrawTime {
     public static float percentage;

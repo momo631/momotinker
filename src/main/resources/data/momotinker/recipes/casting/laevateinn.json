@@ -1,0 +1,9 @@
+{
+  "type": "momotinker:table_nbt_part_swapping",
+  "tools": { "item": "momotinker:laevateinn" },
+  "index": 0,
+  "item_cost": 32,
+  "time_multiplier": 4,
+  "nbt_key": "momotinker:laevateinn_stage",
+  "nbt_value": 0
+}

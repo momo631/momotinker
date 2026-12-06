@@ -1,4 +1,4 @@
-package com.momosensei.momotinker.event;
+package com.momosensei.momotinker.event.client;
 
 import com.momosensei.momotinker.Items.model.OverlayToolModel;
 import com.momosensei.momotinker.Momotinker;

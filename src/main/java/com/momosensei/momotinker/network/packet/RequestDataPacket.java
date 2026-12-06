@@ -1,7 +1,7 @@
 package com.momosensei.momotinker.network.packet;
 
 import com.momosensei.momotinker.network.Channel;
-import com.momosensei.momotinker.util.RandomRecipeManager;
+import com.momosensei.momotinker.recipe.RandomRecipeManager;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
@@ -14,7 +14,7 @@ import java.util.Map;
 import java.util.function.Supplier;
 
 import static com.momosensei.momotinker.Momotinker.getResource;
-import static com.momosensei.momotinker.util.RandomRecipeManager.getShortId;
+import static com.momosensei.momotinker.recipe.RandomRecipeManager.getShortId;
 
 public class RequestDataPacket {
     private final ResourceLocation recipeId;

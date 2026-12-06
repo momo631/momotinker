@@ -4,7 +4,7 @@ package com.momosensei.momotinker.gui.hud;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.IncarnonModifier;
 import com.momosensei.momotinker.Momotinker;
-import com.momosensei.momotinker.gui.hudhelder.IncarnonDrawTime;
+import com.momosensei.momotinker.gui.hud.state.IncarnonDrawTime;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.resources.ResourceLocation;

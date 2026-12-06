@@ -57,7 +57,7 @@ public class LegendarySword extends momomodifier {
     public float getMeleeDamage(@Nonnull IToolStackView tool, ModifierEntry modifier, @Nonnull ToolAttackContext context, float baseDamage, float damage) {
         LivingEntity living =context.getLivingTarget();
         if (living!=null&&living.isOnFire()){
-            return damage * 1.25f;
+            return damage * 1.5f;
         }
         return damage;
     }
