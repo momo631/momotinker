@@ -1,0 +1,33 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "minecraft:netherite_ingot",
+      "amount_needed": 4
+    },
+    {
+      "item": "momotinker:gluttony_core",
+      "amount_needed": 8
+    },
+    {
+      "item": "minecraft:redstone_block",
+      "amount_needed": 7
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
+    }
+  ],
+  "tools": {
+    "tag": "tconstruct:modifiable/durability"
+  },
+  "result": "momotinker:extreme_transformation",
+  "slots": {
+    "abilities": 1
+  }
+}

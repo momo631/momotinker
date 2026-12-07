@@ -3,6 +3,7 @@ package com.momosensei.momotinker.Modifiers.modifiers;
 import com.momosensei.momotinker.Modifiers.momomodifier;
 import com.momosensei.momotinker.register.MomotinkerConfig;
 import com.momosensei.momotinker.util.AttackUtil;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -24,8 +25,8 @@ public class ExplosiveSword extends momomodifier {
     public float getMeleeDamage(@Nonnull IToolStackView tool, ModifierEntry modifier, @Nonnull ToolAttackContext context, float baseDamage, float damage) {
         Player player =context.getPlayerAttacker();
         LivingEntity entity =context.getLivingTarget();
-        if (player != null && entity != null&&!context.isExtraAttack()) {
-            Explode(tool, player, entity, player.level(), damage, 0.3f + 0.1f * modifier.getLevel());
+        if (player != null && entity != null&&!context.isExtraAttack()&&player.level() instanceof ServerLevel level) {
+            Explode(tool, player, entity, level, damage, 0.3f + 0.1f * modifier.getLevel());
         }
         return damage;
     }

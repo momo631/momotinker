@@ -63,6 +63,9 @@ public class KeyToRuin extends momomodifier {
         if (tool.getItem()==MomotinkerTools.entropy_burning_cube.get()
                 ||tool.getItem()==MomotinkerTools.pocket_watch.get()
                 ||tool.getItem()==MomotinkerTools.divine_punishment_spear.get()
+                ||tool.getItem()==MomotinkerTools.nyarlathotep.get()
+                ||tool.getItem()==MomotinkerTools.gungnir.get()
+                ||tool.getItem()==MomotinkerTools.nodens.get()
         ){
             return null;
         }

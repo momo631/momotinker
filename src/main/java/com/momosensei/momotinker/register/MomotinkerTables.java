@@ -66,6 +66,8 @@ public class MomotinkerTables extends MomotinkerMod {
         output.accept(MomotinkerItem.immortal_weiqi.get());
         output.accept(MomotinkerItem.mountain_river_paintings.get());
         output.accept(MomotinkerItem.scorching_fragments.get());
+        output.accept(MomotinkerItem.fruit_cake.get());
+        output.accept(MomotinkerItem.three_dollar_bill.get());
 
 //        output.accept(MomotinkerBlock.tinkerStation.get());
     }

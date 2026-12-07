@@ -1,5 +1,6 @@
 package com.momosensei.momotinker.register;
 
+import com.momosensei.momotinker.Items.block.fruit_cake;
 import com.momosensei.momotinker.event.tree.JujubeWoodSaplingGenerator;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -35,6 +36,9 @@ public class MomotinkerBlock {
 
     public static final RegistryObject<Block> lightning_strike_wood = BLOCK.register("lightning_strike_wood",
             () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> fruit_cake = BLOCK.register("fruit_cake",
+            () -> new fruit_cake(BlockBehaviour.Properties.copy(Blocks.CAKE).noLootTable()));
 
     public static final BlockEntityTypeDeferredRegister BLOCK_ENTITIES = new BlockEntityTypeDeferredRegister(MOD_ID);
     public static final BlockDeferredRegisterExtension BLOCKS = new BlockDeferredRegisterExtension(MOD_ID);

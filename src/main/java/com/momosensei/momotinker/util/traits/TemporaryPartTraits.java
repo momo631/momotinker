@@ -17,7 +17,7 @@ import slimeknights.tconstruct.library.tools.nbt.ToolStack;
 
 import java.util.*;
 
-/** Temporary overrides of material-part contributions, not upgrades or fixed tool traits. */
+
 public final class TemporaryPartTraits {
     private static final ResourceLocation LEVELS = Momotinker.getResource("temporary_part_trait_levels");
     private static final ResourceLocation TRAITS = Momotinker.getResource("temporary_part_trait_entries");
@@ -29,21 +29,9 @@ public final class TemporaryPartTraits {
 
     @FunctionalInterface
     public interface TraitLevelFunction {
-        /**
-         * originalTrait is this material part's ORIGINAL contribution, before merging or overrides.
-         * -1 = original, 0 = no contribution, >0 = target level.
-         * This function should be pure: do not mutate/rebuild the tool inside it.
-         */
         int getLevel(double nbtValue, int partIndex, ModifierEntry originalTrait);
     }
 
-    /**
-     * Per-trait form, e.g. (value, index, original) -> original.getLevel() * 2.
-     * Reads original material contributions via the same modules that normally build the tool.
-     * Saves calculated results, not the callback; results survive ordinary rebuilds and NBT sync.
-     * Call again when input NBT/materials change. Repeated calls never compound the multiplier.
-     * Same-level and -1 results need no override. This replaces any previous per-part policy.
-     */
     public static boolean update(ToolStack tool, ResourceLocation valueKey, TraitLevelFunction function) {
         Objects.requireNonNull(tool, "tool");
         Objects.requireNonNull(valueKey, "valueKey");
@@ -66,7 +54,6 @@ public final class TemporaryPartTraits {
         return true;
     }
 
-    /** Restore CURRENT materials/upgrades. Stop update(), or return -1, to keep it restored. */
     public static boolean clear(ToolStack tool) {
         Objects.requireNonNull(tool, "tool");
         if (!tool.getPersistentData().contains(LEVELS) && !tool.getPersistentData().contains(TRAITS)) {
@@ -96,7 +83,6 @@ public final class TemporaryPartTraits {
         }
     }
 
-    /** Internal Mixin bridge, scoped only around tool trait collection. */
     public static void collect(ToolStack tool, ToolTraitHook hook, ToolDefinition definition,
                                MaterialNBT materials, ModifierBuilder builder) {
         int[] levels = tool.getPersistentData().get(LEVELS, CompoundTag::getIntArray);
@@ -106,7 +92,6 @@ public final class TemporaryPartTraits {
         inContext(context, () -> hook.addTraits(definition, materials, builder));
     }
 
-    /** Display-only: original traits with NO remaining contribution, including from upgrades. */
     public static List<ModifierEntry> getInactiveTraits(IToolStackView tool) {
         int[] levels = tool.getPersistentData().get(LEVELS, CompoundTag::getIntArray);
         CompoundTag traits = tool.getPersistentData().get(TRAITS, CompoundTag::getCompound);
@@ -125,11 +110,6 @@ public final class TemporaryPartTraits {
         return inactive;
     }
 
-    /**
-     * Display-only list. Keeps active entries/order intact and inserts disabled material traits
-     * using vanilla TCon priority and original upgrades-before-traits tie ordering.
-     * Never installs this list on the tool or runs modifier rebuild hooks.
-     */
     public static List<ModifierEntry> getDisplayModifiers(IToolStackView tool) {
         List<ModifierEntry> inactive = getInactiveTraits(tool);
         if (inactive.isEmpty()) {
@@ -168,7 +148,6 @@ public final class TemporaryPartTraits {
         return ACTIVE.get() != null;
     }
 
-    /** Store by part, modifier ID AND source level (different modules may contribute the same ID). */
     private static void saveLevel(CompoundTag entries, int partIndex, ModifierEntry trait, int level) {
         String partKey = Integer.toString(partIndex);
         String traitKey = trait.getId().toString();
@@ -179,7 +158,6 @@ public final class TemporaryPartTraits {
         entries.put(partKey, part);
     }
 
-    /** Internal bridge used only by the two standard material trait modules. */
     public static void addPartTraits(ModifierBuilder builder, List<ModifierEntry> traits, int partIndex) {
         Context context = ACTIVE.get();
         for (ModifierEntry trait : traits) {

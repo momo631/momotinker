@@ -35,7 +35,9 @@
     "jujube_wood": "#B25632",
     "lightning_strike_wood": "#C56D4B",
     "immortal_weiqi": "#CED8E4",
-    "mountain_river_paintings": "#B2A684"
+    "mountain_river_paintings": "#B2A684",
+    "fruit_cake": "#FF8ACB",
+    "three_dollar_bill": "#FFA0F5"
   },
   "modifier.momotinker": {
     "laomochuji": "#596d99",
@@ -136,6 +138,13 @@
     "doomsday": "#000000",
 
     "legendary_sword": "#FB670B",
-    "scorching_sword": "#FE9700"
+    "scorching_sword": "#FE9700",
+
+    "cutting_edge_transformation": "#8EC98E",
+    "extreme_transformation": "#6DC754",
+
+    "rainbow_effects": "#FF8ACB",
+    "rainbow_tool": "#FFA0F5"
+
   }
 }

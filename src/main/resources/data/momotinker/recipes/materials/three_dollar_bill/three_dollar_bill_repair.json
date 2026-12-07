@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "momotinker:three_dollar_bill"
+  },
+  "value": 3,
+  "needed": 1,
+  "material": "momotinker:three_dollar_bill"
+}

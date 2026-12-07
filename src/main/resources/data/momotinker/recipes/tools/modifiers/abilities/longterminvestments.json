@@ -4,15 +4,23 @@
   "inputs": [
     {
       "item": "minecraft:diamond",
-      "amount_needed": 7
+      "amount_needed": 4
     },
     {
       "item": "momotinker:greedy_contract",
-      "amount_needed": 33
+      "amount_needed": 8
     },
     {
       "item": "minecraft:gold_ingot",
       "amount_needed": 63
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
     }
   ],
   "level": {

@@ -103,6 +103,9 @@
   "recipe.momotinker.part_swapping.parts_error": "There are no replaceable components of this type available",
   "recipe.momotinker.modifier.temporarily_invalid": "This feature is currently temporarily unavailable",
   "recipe.momotinker.modifier.scorching_sword": "This feature is mutually exclusive with [Legendary Sword]",
+  "recipe.momotinker.modifier.cutting_edge_transformation": "This feature is mutually exclusive with [Extreme Transformation]",
+  "recipe.momotinker.modifier.extreme_transformation": "This feature is mutually exclusive with [Cutting Edge Transformation]",
+  "recipe.momotinker.modifier.too_few_parts": "Insufficient available parts",
 
   "stat.tconstruct.slot.prefix.mystery": "Mystery:",
   "stat.tconstruct.slot.display.mystery": "Mystery",
@@ -245,7 +248,7 @@
   "item.momotinker.tooltip.star_seeking_pointer3": "The current target location being pursued:(",
   "item.momotinker.tooltip.star_seeking_pointer4": "Target not found",
 
-  "item.momotinker.rhythm_slime": "Rhythm Slime",
+  "item.momotinker.rhythm_slime": "§dRhythm Slime§",
   "item.momotinker.tooltip.rhythm_slime1": "Oh, look at this little guy",
 
   "item.momotinker.dragon_jade": "§5EnderDragon Jade§",
@@ -269,7 +272,7 @@
   "item.momotinker.tooltip.mountain_river_paintings1": "The freedom in my heart allows me to see the mountains and rivers of the past",
   "item.momotinker.tooltip.mountain_river_paintings2": "When a map is soaked in water, there is a 5% chance that it will change to that item every second (requiring a player to be present within 200 squares)",
 
-  "item.momotinker.revelation_fruit": "Revelation Fruit",
+  "item.momotinker.revelation_fruit": "§dRevelation Fruit§",
   "item.momotinker.tooltip.revelation_fruit1": "",
   "item.momotinker.tooltip.revelation_fruit2": "",
   "item.momotinker.tooltip.revelation_fruit3": "",
@@ -277,6 +280,13 @@
   "item.momotinker.scorching_fragments": "§o[Scorching Fragments]§",
   "item.momotinker.tooltip.scorching_fragments1": "It is the fragment of a blade wielded by the existence awaiting its end amidst such ruins—a husk of power entirely in slumber",
   "item.momotinker.tooltip.scorching_fragments2": "Search for 'Suspicious Sand' or 'Desert Pyramid'",
+
+  "item.momotinker.fruit_cake": "§cFruit §aCake§",
+  "block.momotinker.fruit_cake": "§cFruit §aCake§",
+  "item.momotinker.tooltip.fruit_cake1": "Taste the Rainbow",
+
+  "item.momotinker.three_dollar_bill": "§d3 Dollar Bill§",
+  "item.momotinker.tooltip.three_dollar_bill1": "queer as a three dollar bill",
 
 
   "itemGroup.momotinker.tools": "Momotinker Tools",
@@ -429,6 +439,10 @@
   "material.momotinker.immortal_weiqi.encyclopedia": "The axe is all rotten, and the old friends are also gone",
   "material.momotinker.mountain_river_paintings": "Mountain River Paintings",
   "material.momotinker.mountain_river_paintings.encyclopedia": "The freedom in my heart allows me to see the mountains and rivers of the past",
+  "material.momotinker.fruit_cake": "Fruit Cake",
+  "material.momotinker.fruit_cake.encyclopedia": "Taste the Rainbow!",
+  "material.momotinker.three_dollar_bill": "3 Dollar Bill",
+  "material.momotinker.three_dollar_bill.encyclopedia": "queer as a three dollar bill",
 
   "modifier.momotinker.laomochuji": "laomochuji",
   "modifier.momotinker.laomochuji.flavor": "Test flavor",
@@ -901,8 +915,23 @@
 
   "modifier.momotinker.scorching_sword": "Scorching Sword",
   "modifier.momotinker.scorching_sword.flavor": "scald scald scald scald scald",
-  "modifier.momotinker.scorching_sword.description": "Attack and ignite the target, dealing an additional 10% damage to the burning target at each level. Once the weapon is damaged, it is more difficult to repair, but can be repaired using [Scorching Fragments]",
-  "modifier.momotinker.tooltip.scorching_sword1": "Attempt to pour fluid material to turn it into a legendary sword (this action is irreversible)"
+  "modifier.momotinker.scorching_sword.description": "Attack and ignite the target, dealing an additional 20% damage to the burning target at each level. Once the weapon is damaged, it is more difficult to repair, but can be repaired using [Scorching Fragments]",
+  "modifier.momotinker.tooltip.scorching_sword1": "Attempt to pour fluid material to turn it into a legendary sword (this action is irreversible)",
 
+  "modifier.momotinker.cutting_edge_transformation": "Cutting Edge Transformation",
+  "modifier.momotinker.cutting_edge_transformation.flavor": "Is it a bit too extreme...",
+  "modifier.momotinker.cutting_edge_transformation.description": "Each level adds one to the characteristic level of the first component, at the cost of subtracting one from the characteristic level of the last component. If the level has already been deducted, it is passed to the second to last component until the positive number is first",
+
+  "modifier.momotinker.extreme_transformation": "Extreme Transformation",
+  "modifier.momotinker.extreme_transformation.flavor": "There is no such renovation at all!",
+  "modifier.momotinker.extreme_transformation.description": "Each level doubles the feature level of the first component, at the cost of disabling the feature of the last to last component. If it has been disabled, it is passed on to the second to last component until it reaches the first positive value",
+
+  "modifier.momotinker.rainbow_effects": "Fruit Cake",
+  "modifier.momotinker.rainbow_effects.flavor": "Rainbow effects!",
+  "modifier.momotinker.rainbow_effects.description": "The tool will randomly attach the characteristic effects of other materials every time it attacks, and an additional material will be added for each level increase",
+
+  "modifier.momotinker.rainbow_tool": "3 Dollar Bill",
+  "modifier.momotinker.rainbow_tool.flavor": "Rainbow tool",
+  "modifier.momotinker.rainbow_tool.description": "The attack of the tool will attach the characteristic effects of other materials, randomly every 7 seconds, and an additional material will be added for each level increase"
 
 }

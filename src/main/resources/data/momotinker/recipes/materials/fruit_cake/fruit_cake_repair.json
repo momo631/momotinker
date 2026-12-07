@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "momotinker:fruit_cake"
+  },
+  "value": 7,
+  "needed": 1,
+  "material": "momotinker:fruit_cake"
+}

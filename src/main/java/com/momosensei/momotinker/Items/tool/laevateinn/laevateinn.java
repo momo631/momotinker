@@ -258,41 +258,6 @@ public class laevateinn extends ModifiableItem {
             if (stage < 0) {
                 data.putInt(laevateinn_stage, 0);
             }
-
-//            TemporaryPartTraits.update(
-//                    tool,
-//                    laevateinn_stage,
-//                    (value, partIndex, originalTrait) -> {
-//                        value = stage;
-//                        int originalLevel = originalTrait.getLevel();
-//                        switch ((int) value) {
-//                            case 0 -> {
-//                                return switch (partIndex + 1) {
-//                                    case 1 -> originalLevel * 8;
-//                                    case 2, 3 -> originalLevel * 2;
-//                                    default -> 0;
-//                                };
-//                            }
-//                            case 1 -> {
-//                                return switch (partIndex + 1) {
-//                                    case 1 -> originalLevel * 4;
-//                                    case 2, 3, 4 -> -1;
-//                                    default -> 0;
-//                                };
-//                            }
-//                            case 2 -> {
-//                                return switch (partIndex + 1) {
-//                                    case 1 -> originalLevel * 2;
-//                                    case 2, 3, 4, 5 -> -1;
-//                                    default -> 0;
-//                                };
-//                            }
-//                            default -> {
-//                                return -1;
-//                            }
-//                        }
-//                    }
-//            );
         }
     }
 

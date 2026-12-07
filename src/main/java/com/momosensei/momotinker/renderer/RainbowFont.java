@@ -1,7 +1,5 @@
 package com.momosensei.momotinker.renderer;
 
-
-import net.minecraft.ChatFormatting;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
@@ -14,138 +12,106 @@ import org.jetbrains.annotations.NotNull;
 import org.joml.Matrix4f;
 
 import java.awt.*;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.Objects;
 import java.util.function.Function;
 
-
+/** 客户端彩虹字体；每个调用方可以创建独立的效果配置。 */
 public class RainbowFont extends Font {
-    // 字体大小变化的配置常量
-    private static final float WAVE_AMPLITUDE = 0f;
-    private static final float WAVE_SPEED = 0f;
-    private static final float WAVE_FREQUENCY = 0f;
-    private static final float COLOR_CYCLE_SPEED = 0.00008f;
-    private static final float CHAR_SPACING = 1.0f;
+    /**
+     * 时间参数以毫秒为单位；波动/缩放速度为弧度每毫秒，颜色速度为色相圈数每毫秒。
+     * 相邻字符的 waveFrequency、sizePhaseStep 为弧度，rainbowOffsetFactor 为色相圈数。
+     */
+    public record Settings(float waveAmplitude, float waveSpeed, float waveFrequency,
+                           float colorCycleSpeed, float charSpacing, float rainbowOffsetFactor,
+                           float saturation, float brightness, float sizeOscillationAmplitude,
+                           float sizeOscillationSpeed, float baseScale, float sizePhaseStep) {
+        public static final Settings DEFAULT = new Settings(
+                0f, 0f, 0f, 0.00008f, 1f, 0.01f,
+                0.9f, 0.75f, 0f, 0f, 1f, 0.3f);
 
-    private static final float RAINBOW_OFFSET_FACTOR = 0.01f;
-    private static final float SATURATION = 0.9f;
-    private static final float BRIGHTNESS = 0.75f;
-    // 新增的大小变化参数
-    private static final float SIZE_OSCILLATION_AMPLITUDE = 0f; // 大小变化幅度 (20%)
-    private static final float SIZE_OSCILLATION_SPEED = 0f; // 大小变化速度
-    private static final float BASE_SCALE = 1.0f; // 基础大小
-
-    // 用于存储每个字符的大小状态
-    private final Map<Character, Float> charScales = new HashMap<>();
-
-    public RainbowFont(Function<ResourceLocation, FontSet> fontGetter, boolean filter) {
-        super(fontGetter, filter);
+        public Settings {
+            for (float value : new float[]{waveAmplitude, waveSpeed, waveFrequency, colorCycleSpeed,
+                    charSpacing, rainbowOffsetFactor, saturation, brightness, sizeOscillationAmplitude,
+                    sizeOscillationSpeed, baseScale, sizePhaseStep}) {
+                if (!Float.isFinite(value)) {
+                    throw new IllegalArgumentException("RainbowFont settings must be finite");
+                }
+            }
+            if (saturation < 0 || saturation > 1 || brightness < 0 || brightness > 1) {
+                throw new IllegalArgumentException("Saturation and brightness must be in [0, 1]");
+            }
+            if (charSpacing <= 0 || baseScale <= 0 || sizeOscillationAmplitude < 0
+                    || sizeOscillationAmplitude >= baseScale) {
+                throw new IllegalArgumentException("Spacing and all animated scales must be positive");
+            }
+        }
     }
 
+    private final Settings settings;
+
+    public RainbowFont(Function<ResourceLocation, FontSet> fontGetter, boolean filter, Settings settings) {
+        super(fontGetter, filter);
+        this.settings = Objects.requireNonNull(settings, "settings");
+    }
+
+    public RainbowFont(Function<ResourceLocation, FontSet> fontGetter, boolean filter) {
+        this(fontGetter, filter, Settings.DEFAULT);
+    }
+
+    /** 仅在客户端调用。保留无参入口以兼容原有调用方。 */
     public static RainbowFont getFont() {
-        return new RainbowFont(Minecraft.getInstance().font.fonts, false);
+        return getFont(Settings.DEFAULT);
+    }
+
+    public static RainbowFont getFont(Settings settings) {
+        return new RainbowFont(Minecraft.getInstance().font.fonts, false, settings);
+    }
+
+    public Settings getSettings() {
+        return settings;
     }
 
     @Override
     public int drawInBatch(@NotNull FormattedCharSequence text, float x, float y, int rgb,
                            boolean dropShadow, @NotNull Matrix4f matrix,
-                           @NotNull MultiBufferSource buffer,
-                           @NotNull DisplayMode displayMode,
+                           @NotNull MultiBufferSource buffer, @NotNull DisplayMode displayMode,
                            int backgroundColor, int packedLightCoords) {
-
-        String plainText = extractPlainText(text);
-        if (plainText == null || plainText.isEmpty()) {
-            return (int) x;
-        }
-
         long time = Util.getMillis();
-        float baseHue = (time * COLOR_CYCLE_SPEED) % 1.0f;
-        float waveTime = time * WAVE_SPEED;
+        double baseHue = time * (double) settings.colorCycleSpeed();
+        double waveTime = time * (double) settings.waveSpeed();
+        float[] cursor = {x};
+        int[] charIndex = {0};
+        text.accept((index, style, codePoint) -> {
+            int i = charIndex[0]++;
+            float waveOffset = (float) Math.sin(waveTime + i * (double) settings.waveFrequency())
+                    * settings.waveAmplitude();
+            double hue = baseHue + i * (double) settings.rainbowOffsetFactor();
+            float wrappedHue = (float) (hue - Math.floor(hue));
+            int color = (rgb & 0xFF000000) | (Color.HSBtoRGB(wrappedHue,
+                    settings.saturation(), settings.brightness()) & 0x00FFFFFF);
+            float scale = settings.baseScale() + (float) Math.sin(
+                    time * (double) settings.sizeOscillationSpeed() + i * (double) settings.sizePhaseStep())
+                    * settings.sizeOscillationAmplitude();
 
-        for (int i = 0; i < plainText.length(); i++) {
-            char c = plainText.charAt(i);
-            String charStr = String.valueOf(c);
-
-            // 计算波动效果
-            float waveOffset = (float) Math.sin(waveTime + i * WAVE_FREQUENCY) * WAVE_AMPLITUDE;
-
-            // 计算彩虹颜色
-            float charH = (baseHue + i * RAINBOW_OFFSET_FACTOR) % 1.0f;
-            float charS = SATURATION;
-            float charV =  BRIGHTNESS;
-//            if (charH>=0.85){
-//                charH = (baseHue*0.01f + i * RAINBOW_OFFSET_FACTOR) % 1.0f;
-//            }
-//            if (charH>=0.85&&charH<0.9){
-//                charS=(i * RAINBOW_OFFSET_FACTOR - baseHue*18) % 1.0f;
-//            }else if (charH>=0.9&&charH<0.95){
-//                charS=0;
-//                charV=(i * RAINBOW_OFFSET_FACTOR - baseHue*15) % 1.0f;
-//            }else if (charH>=0.95){
-//                charS=(i * RAINBOW_OFFSET_FACTOR + baseHue*18) % 1.0f;
-//                charV=(i * RAINBOW_OFFSET_FACTOR + baseHue*15) % 1.0f;
-//            }
-            int charColor = calculateColor(charH, charS, charV, rgb);
-
-            // 计算平滑的大小变化
-            float sizeScale = calculateSizeScale(time, i, c);
-
-            // 创建缩放矩阵
-            Matrix4f scaledMatrix = new Matrix4f(matrix);
-            scaledMatrix.translate(x, y + waveOffset, 0);
-            scaledMatrix.translate(-x, -(y + waveOffset), 0);
-
-            // 绘制字符
-            super.drawInBatch(charStr, x, y + waveOffset, charColor,
-                    dropShadow, scaledMatrix, buffer,
+            // 保留字体、粗体、斜体等样式，并按 Unicode 码点绘制，避免拆开代理对。
+            FormattedCharSequence glyph = sink -> sink.accept(0, style.withColor(color & 0x00FFFFFF), codePoint);
+            Matrix4f transformed = new Matrix4f(matrix)
+                    .translate(cursor[0], y + waveOffset, 0)
+                    .scale(scale, scale, 1f);
+            super.drawInBatch(glyph, 0, 0, color, dropShadow, transformed, buffer,
                     displayMode, backgroundColor, packedLightCoords);
-
-            // 更新字符间距（考虑缩放因素）
-            x += this.width(charStr) * CHAR_SPACING * sizeScale;
-        }
-
-        return (int) x;
-    }
-
-    // 计算平滑的大小变化
-    private float calculateSizeScale(long time, int charIndex, char c) {
-        // 为每个字符创建独立但相关的缩放动画
-        float phase = (time * SIZE_OSCILLATION_SPEED) + (charIndex * 0.3f);
-
-        // 使用正弦波创建平滑的脉动效果
-        float oscillation = (float) Math.sin(phase) * SIZE_OSCILLATION_AMPLITUDE;
-
-        // 计算最终缩放比例
-        return BASE_SCALE + oscillation;
+            cursor[0] += super.width(glyph) * settings.charSpacing() * scale;
+            return true;
+        });
+        return (int) cursor[0];
     }
 
     @Override
     public int drawInBatch(@NotNull String text, float x, float y, int color,
                            boolean dropShadow, @NotNull Matrix4f matrix,
-                           @NotNull MultiBufferSource buffer,
-                           @NotNull DisplayMode displayMode,
+                           @NotNull MultiBufferSource buffer, @NotNull DisplayMode displayMode,
                            int backgroundColor, int packedLightCoords) {
-        return this.drawInBatch(Component.literal(text).getVisualOrderText(),
-                x, y, color, dropShadow,
-                matrix, buffer, displayMode,
-                backgroundColor, packedLightCoords);
-    }
-
-
-
-    // Helper methods (保持不变)
-    private String extractPlainText(FormattedCharSequence text) {
-        StringBuilder builder = new StringBuilder();
-        text.accept((index, style, codePoint) -> {
-            builder.appendCodePoint(codePoint);
-            return true;
-        });
-        return ChatFormatting.stripFormatting(builder.toString());
-    }
-
-    private int calculateColor(float hue, float saturation, float brightness, int baseColor) {
-        int alpha = baseColor & 0xFF000000;
-        int rgb = Color.HSBtoRGB(hue, saturation, brightness);
-        return alpha | (rgb & 0x00FFFFFF);
+        return drawInBatch(Component.literal(text).getVisualOrderText(), x, y, color, dropShadow,
+                matrix, buffer, displayMode, backgroundColor, packedLightCoords);
     }
 }

@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": -0.3,
+      "mining_speed": 0.13,
+      "melee_speed": -0.13,
+      "melee_damage": -0.13
+    },
+    "tconstruct:head": {
+      "durability": 333,
+      "mining_speed": 3,
+      "mining_tier": "minecraft:wood",
+      "melee_attack": 3
+    },
+    "tconstruct:limb": {
+      "durability": 333,
+      "draw_speed": -0.33,
+      "velocity": 0.03,
+      "accuracy": 0.03
+    },
+    "tconstruct:grip": {
+      "durability": -0.3,
+      "accuracy": 0.03,
+      "melee_damage": 3
+    }
+  }
+}

@@ -103,6 +103,9 @@
   "recipe.momotinker.part_swapping.parts_error": "不存在该类型的可替换部件",
   "recipe.momotinker.modifier.temporarily_invalid": "该特性当前暂时失效",
   "recipe.momotinker.modifier.scorching_sword": "该特性与[传说之剑]互斥",
+  "recipe.momotinker.modifier.cutting_edge_transformation": "该特性与[极端改造]互斥",
+  "recipe.momotinker.modifier.extreme_transformation": "该特性与[尖端改造]互斥",
+  "recipe.momotinker.modifier.too_few_parts": "可用部件不足",
 
   "stat.tconstruct.slot.prefix.mystery": "奥秘槽:",
   "stat.tconstruct.slot.display.mystery": "奥秘",
@@ -278,6 +281,13 @@
   "item.momotinker.tooltip.scorching_fragments1": "它是在这样的废墟之中，等待终结的存在所挥动的剑的碎片，一片力量全部处于休眠之中的残滓",
   "item.momotinker.tooltip.scorching_fragments2": "在可疑的沙子或沙漠神殿中寻找",
 
+  "item.momotinker.fruit_cake": "§c水§a果§c蛋§a糕§",
+  "block.momotinker.fruit_cake": "§c水§a果§c蛋§a糕§",
+  "item.momotinker.tooltip.fruit_cake1": "滋味无穷!",
+
+  "item.momotinker.three_dollar_bill": "§d3美元纸币§",
+  "item.momotinker.tooltip.three_dollar_bill1": "十分奇怪",
+
 
   "itemGroup.momotinker.tools": "墨工坊模组-工具",
 
@@ -435,6 +445,10 @@
   "material.momotinker.immortal_weiqi.encyclopedia": "斧柯尽烂，无复时人",
   "material.momotinker.mountain_river_paintings": "山河卷意",
   "material.momotinker.mountain_river_paintings.encyclopedia": "自在吾心，山河依在",
+  "material.momotinker.fruit_cake": "水果蛋糕",
+  "material.momotinker.fruit_cake.encyclopedia": "尝尝彩虹!",
+  "material.momotinker.three_dollar_bill": "3美元纸币",
+  "material.momotinker.three_dollar_bill.encyclopedia": "像3美元的纸币一样奇怪",
 
   "modifier.momotinker.laomochuji": "牢墨出击",
   "modifier.momotinker.laomochuji.flavor": "请输入文本",
@@ -907,8 +921,24 @@
 
   "modifier.momotinker.scorching_sword": "灼热之剑",
   "modifier.momotinker.scorching_sword.flavor": "锟斤拷锟斤拷锟斤拷烫烫烫烫烫",
-  "modifier.momotinker.scorching_sword.description": "攻击引燃目标，每等级对燃烧的目标格外造成10%的附加火焰伤害，武器损坏后更难修复，但是可以使用[灼热的碎片]进行修复",
-  "modifier.momotinker.tooltip.scorching_sword1": "尝试用流体材料浇筑使其变为传说之剑(该行为不可逆)"
+  "modifier.momotinker.scorching_sword.description": "攻击引燃目标，每等级对燃烧的目标格外造成20%的附加火焰伤害，武器损坏后更难修复，但是可以使用[灼热的碎片]进行修复",
+  "modifier.momotinker.tooltip.scorching_sword1": "尝试用流体材料浇筑使其变为传说之剑(该行为不可逆)",
+
+  "modifier.momotinker.cutting_edge_transformation": "尖端改造",
+  "modifier.momotinker.cutting_edge_transformation.flavor": "是不是有点太极端了",
+  "modifier.momotinker.cutting_edge_transformation.description": "每级使得第一个部件提供的特性等级加一，代价是倒数第一个部件提供的特性等级减一，若已被扣除等级则递至倒数第二部件直至正数第一部件",
+
+  "modifier.momotinker.extreme_transformation": "极端改造",
+  "modifier.momotinker.extreme_transformation.flavor": "根本没有这种改造",
+  "modifier.momotinker.extreme_transformation.description": "每级使得第一个部件提供的特性等级翻倍，代价是倒数第一个部件提供的特性被禁用，若已被禁用则递至倒数第二部件直至正数第一部件",
+
+  "modifier.momotinker.rainbow_effects": "水果蛋糕",
+  "modifier.momotinker.rainbow_effects.flavor": "彩虹效果!",
+  "modifier.momotinker.rainbow_effects.description": "工具每次攻击都会随机附加其他材料的特性效果，每上升一级格外附加一种材料",
+
+  "modifier.momotinker.rainbow_tool": "3美元纸币",
+  "modifier.momotinker.rainbow_tool.flavor": "彩虹工具",
+  "modifier.momotinker.rainbow_tool.description": "工具的攻击会附加其他材料的特性效果，每隔7秒随机一次，每上升一级格外附加一种材料"
 
 
 }

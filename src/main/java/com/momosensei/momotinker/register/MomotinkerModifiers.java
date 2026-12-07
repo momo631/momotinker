@@ -131,4 +131,10 @@ public class MomotinkerModifiers {
     public static final StaticModifier<LegendarySword> legendary_sword=MODIFIERS.register("legendary_sword", LegendarySword::new);
     public static final StaticModifier<ScorchingSword> scorching_sword=MODIFIERS.register("scorching_sword", ScorchingSword::new);
 
+    public static final StaticModifier<CuttingEdgeTransformation> cutting_edge_transformation=MODIFIERS.register("cutting_edge_transformation", CuttingEdgeTransformation::new);
+    public static final StaticModifier<ExtremeTransformation> extreme_transformation=MODIFIERS.register("extreme_transformation", ExtremeTransformation::new);
+
+    public static final StaticModifier<RainbowEffects> rainbow_effects=MODIFIERS.register("rainbow_effects", RainbowEffects::new);
+    public static final StaticModifier<RainbowTool> rainbow_tool=MODIFIERS.register("rainbow_tool", RainbowTool::new);
+
 }
