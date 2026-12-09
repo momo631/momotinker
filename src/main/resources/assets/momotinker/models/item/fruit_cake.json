@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "minecraft:item/cake"
+    "layer0": "momotinker:item/other/fruit_cake"
   }
 }

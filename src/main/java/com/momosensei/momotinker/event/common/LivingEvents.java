@@ -34,6 +34,7 @@ import net.minecraft.world.entity.monster.Witch;
 import net.minecraft.world.entity.monster.warden.Warden;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.CraftingMenu;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -53,13 +54,11 @@ import net.minecraftforge.event.entity.living.BabyEntitySpawnEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.living.MobSpawnEvent;
-import net.minecraftforge.event.entity.player.BonemealEvent;
-import net.minecraftforge.event.entity.player.EntityItemPickupEvent;
-import net.minecraftforge.event.entity.player.PlayerDestroyItemEvent;
-import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;
+import net.minecraftforge.event.entity.player.*;
 import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.event.village.VillagerTradesEvent;
 import net.minecraftforge.eventbus.api.Event;
+import net.minecraftforge.items.ItemHandlerHelper;
 import slimeknights.tconstruct.library.tools.helper.ModifierUtil;
 import slimeknights.tconstruct.library.tools.nbt.ModDataNBT;
 
@@ -85,6 +84,7 @@ public class LivingEvents {
         MinecraftForge.EVENT_BUS.addListener(this::OnLivingTick);
         MinecraftForge.EVENT_BUS.addListener(this::OnCheckSpawn);
         MinecraftForge.EVENT_BUS.addListener(this::OnPlayerDestroyItem);
+        MinecraftForge.EVENT_BUS.addListener(this::OnItemCrafted);
     }
 
     private static final ResourceLocation lusttest = Momotinker.getResource("lusttest");
@@ -509,5 +509,28 @@ public class LivingEvents {
         long time = minecraftTime % 24000;
         if (time < 0) time += 24000;
         return (time < 6000)||(time > 18000);
+    }
+
+    private void OnItemCrafted(PlayerEvent.ItemCraftedEvent event) {
+        boolean config_all = MomotinkerConfig.special_acquisition.get();
+        if (!config_all)return;
+        Player player = event.getEntity();
+        if (player == null || player.level().isClientSide()) {
+            return;
+        }
+        if (!(player.containerMenu instanceof CraftingMenu)) {
+            return;
+        }
+        ItemStack crafted = event.getCrafting();
+        boolean config = MomotinkerConfig.three_dollar_bill.get();
+        if (config && StageMeteor.getStageFloat() == 1) {
+            if (!crafted.is(Items.PAPER)) {
+                return;
+            }
+            if (player.getRandom().nextDouble() < 0.1D) {
+                ItemStack stack = new ItemStack(MomotinkerItem.three_dollar_bill.get().getDefaultInstance().getItem());
+                ItemHandlerHelper.giveItemToPlayer(player, stack);
+            }
+        }
     }
 }

@@ -1,11 +1,11 @@
 {
   "variants": {
-    "bites=0": { "model": "minecraft:block/cake" },
-    "bites=1": { "model": "minecraft:block/cake_slice1" },
-    "bites=2": { "model": "minecraft:block/cake_slice2" },
-    "bites=3": { "model": "minecraft:block/cake_slice3" },
-    "bites=4": { "model": "minecraft:block/cake_slice4" },
-    "bites=5": { "model": "minecraft:block/cake_slice5" },
-    "bites=6": { "model": "minecraft:block/cake_slice6" }
+    "bites=0": { "model": "momotinker:block/fruit_cake" },
+    "bites=1": { "model": "momotinker:block/fruit_cake_slice1" },
+    "bites=2": { "model": "momotinker:block/fruit_cake_slice2" },
+    "bites=3": { "model": "momotinker:block/fruit_cake_slice3" },
+    "bites=4": { "model": "momotinker:block/fruit_cake_slice4" },
+    "bites=5": { "model": "momotinker:block/fruit_cake_slice5" },
+    "bites=6": { "model": "momotinker:block/fruit_cake_slice6" }
   }
 }

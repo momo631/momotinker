@@ -48,6 +48,8 @@ public class MomotinkerConfig {
             .define("immortal_weiqi is special acquisition",true);
     public static final ForgeConfigSpec.BooleanValue mountain_river_paintings=item.comment("mountain_river_paintings")
             .define("mountain_river_paintings is special acquisition",true);
+    public static final ForgeConfigSpec.BooleanValue three_dollar_bill=item.comment("three_dollar_bill")
+            .define("three_dollar_bill is special acquisition",true);
 
     public static final ForgeConfigSpec Itemspec=item.pop().build();
 
