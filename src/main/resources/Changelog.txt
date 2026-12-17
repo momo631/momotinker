@@ -1,0 +1,9 @@
+2026.12.1
+Adapted to [Tinkers' Construct 3]-3.12.0.220 version and [Mantle]-1.11.117 version.
+Remove dependency mod [PlayerAnimator].
+Optimized the textual description of some features and adjusted the numerical values of some features.
+The mechanism of [Meteor Nucleus] is adjusted as follows: after obtaining the [Interdimensional Crystal] for the first time, they will land three times over time and will no longer land. They need to right-click and consume one [Interdimensional Crystal] to land again three times.
+['Conquest'] renamed to [Nyarlathotep].
+The [Trigger Blade] has been remade as the [Vacancy Blade], only modifying its appearance and special effects, without altering the actual combat parts such as numerical values.
+Add a new weapon [Gunnar] [Nordens], obtained by strengthening the [Key To Ruin] on the [Divine Punishment Spear] and [Pocket Watch].
+Added 4 types of materials and 4 types of reinforcement. Material acquisition can be accessed in the game for detailed viewing.
