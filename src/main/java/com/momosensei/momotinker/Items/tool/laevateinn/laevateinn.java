@@ -177,7 +177,7 @@ public class laevateinn extends ModifiableItem {
             }
         }
         if (charging_usage) {
-            data.putFloat(laevateinn_charging, charging - 80 * cooldownFunction);
+            int a = 80;
             damageMultiplier *= 2F;
             fireSeconds *=2 ;
             if (charging == 0) {
@@ -187,7 +187,9 @@ public class laevateinn extends ModifiableItem {
                     damageMultiplier *= 1.5F;
                 }
                 data.putBoolean(laevateinn_charging_usage, false);
+                a = 40;
             }
+            data.putFloat(laevateinn_charging, charging - a * cooldownFunction);
         }
         float damage = AttackUtil.attackDamage(tool, player, target, () -> 1, false, damageMultiplier);
         if (stage<3) {

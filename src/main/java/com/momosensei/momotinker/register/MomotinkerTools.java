@@ -74,8 +74,6 @@ public final class MomotinkerTools extends MomotinkerTables {
         acceptTool(output, entropy_burning_cannon);
         acceptTool(output, pocket_watch);
 
-        acceptTool(output, laevateinn);
-
         tab.accept(MomotinkerItem.twilight_ego.get());
         tab.accept(MomotinkerItem.star_seeking_pointer.get());
     }
