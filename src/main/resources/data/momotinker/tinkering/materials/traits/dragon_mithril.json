@@ -1,0 +1,34 @@
+{
+  "perStat": {
+    "tconstruct:melee_harvest": [
+      {
+        "name": "momotinker:dragon_masonry",
+        "level": 1
+      },
+      {
+        "name": "momotinker:secret_of_hill",
+        "level": 1
+      }
+    ],
+    "tconstruct:armor": [
+      {
+        "name": "momotinker:dragon_contract",
+        "level": 1
+      },
+      {
+        "name": "momotinker:secret_of_hill",
+        "level": 1
+      }
+    ],
+    "tconstruct:ranged": [
+      {
+        "name": "momotinker:dragon_masonry",
+        "level": 1
+      },
+      {
+        "name": "momotinker:secret_of_hill",
+        "level": 1
+      }
+    ]
+  }
+}

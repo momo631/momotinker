@@ -5,6 +5,7 @@ import com.c2h6s.etstlib.register.EtSTLibHooks;
 import com.c2h6s.etstlib.tool.hooks.CriticalAttackModifierHook;
 import com.c2h6s.etstlib.tool.hooks.LeftClickModifierHook;
 import com.c2h6s.etstlib.tool.hooks.ModifyDamageSourceModifierHook;
+import com.momosensei.momotinker.Modifiers.hook.SlotTrackerHook;
 import com.momosensei.momotinker.Modifiers.hook.SweepAttackModifierHook;
 import com.momosensei.momotinker.register.MomotinkerHook;
 import net.minecraft.core.BlockPos;
@@ -64,6 +65,7 @@ import slimeknights.tconstruct.library.modifiers.hook.ranged.ProjectileHitModifi
 import slimeknights.tconstruct.library.modifiers.hook.ranged.ProjectileLaunchModifierHook;
 import slimeknights.tconstruct.library.modifiers.hook.ranged.ProjectileShootModifierHook;
 import slimeknights.tconstruct.library.module.ModuleHookMap;
+import slimeknights.tconstruct.library.tools.SlotType;
 import slimeknights.tconstruct.library.tools.context.EquipmentChangeContext;
 import slimeknights.tconstruct.library.tools.context.EquipmentContext;
 import slimeknights.tconstruct.library.tools.context.ToolAttackContext;
@@ -76,6 +78,7 @@ import slimeknights.tconstruct.library.tools.item.IModifiable;
 import slimeknights.tconstruct.library.tools.nbt.*;
 import slimeknights.tconstruct.library.tools.stat.ModifierStatsBuilder;
 import slimeknights.tconstruct.library.tools.stat.ToolStats;
+import slimeknights.tconstruct.library.utils.RestrictedCompoundTag;
 
 import java.util.List;
 import java.util.function.BiConsumer;
@@ -87,7 +90,8 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
         ModifyDamageModifierHook, ModifierRemovalHook, BlockBreakModifierHook, EntityInteractionModifierHook, ToolStatsModifierHook,
         ToolDamageModifierHook,ModifyDamageSourceModifierHook,  VolatileDataModifierHook, RequirementsModifierHook, ValidateModifierHook,
         RepairFactorModifierHook, ModifierTraitHook, ProtectionModifierHook, ProjectileShootModifierHook, SlotStackModifierHook,
-        GeneralInteractionModifierHook, CriticalAttackModifierHook, MeleeHitToolHook, SweepAttackModifierHook, LeftClickModifierHook {
+        GeneralInteractionModifierHook, CriticalAttackModifierHook, MeleeHitToolHook, SweepAttackModifierHook, LeftClickModifierHook,
+        RawDataModifierHook, SlotTrackerHook {
 
     public momomodifier() {
         MinecraftForge.EVENT_BUS.addListener(this::OnLivingHurt);
@@ -109,6 +113,7 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
         builder.addHook(this, ModifierHooks.PROTECTION, ModifierHooks.MODIFIER_TRAITS,ModifierHooks.PROJECTILE_SHOT);
         builder.addHook(this, ModifierHooks.SLOT_STACK, ModifierHooks.GENERAL_INTERACT, EtSTLibHooks.CRITICAL_ATTACK);
         builder.addHook(this, ToolHooks.MELEE_HIT, MomotinkerHook.SWEEP_ATTACK, EtSTLibHooks.LEFT_CLICK);
+        builder.addHook(this, ModifierHooks.RAW_DATA, MomotinkerHook.SLOT_TRACKER);
 
     }
 
@@ -293,8 +298,20 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
     public double modifySweepRange(IToolStackView tool, ModifierEntry modifier, ToolAttackContext context, double baseRange) {
         return this.onGetSweepRange(tool, modifier,context, baseRange);
     }
-
-
+    @Override
+    public void addRawData(IToolStackView tool, ModifierEntry modifier, RestrictedCompoundTag tag) {
+    }
+    @Override
+    public void removeRawData(IToolStackView tool, Modifier modifier, RestrictedCompoundTag tag) {
+    }
+    @Override
+    public SlotType getTrackedSlot() {
+        return SlotTrackerHook.super.getTrackedSlot();
+    }
+    @Override
+    public void onRebuildEnd(IToolStackView tool, ModifierEntry modifier, int maxValue) {
+        SlotTrackerHook.super.onRebuildEnd(tool, modifier, maxValue);
+    }
     public float onGetMeleeDamage(IToolStackView tool, ModifierEntry modifier, ToolAttackContext context, float baseDamage, float damage) {
         return damage;
     }

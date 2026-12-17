@@ -2,6 +2,7 @@ package com.momosensei.momotinker.register;
 
 import com.momosensei.momotinker.Items.block.fruit_cake;
 import com.momosensei.momotinker.event.tree.JujubeWoodSaplingGenerator;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
@@ -16,6 +17,7 @@ import slimeknights.tconstruct.common.registration.BlockDeferredRegisterExtensio
 import java.util.function.Function;
 
 import static com.momosensei.momotinker.Momotinker.MOD_ID;
+
 public class MomotinkerBlock {
     public static final DeferredRegister<Block> BLOCK = DeferredRegister.create(ForgeRegistries.BLOCKS, MOD_ID);
     public static final RegistryObject<Block> Laomo_block = BLOCK.register("laomo_block",
@@ -23,10 +25,12 @@ public class MomotinkerBlock {
     public static final RegistryObject<Block> dimensional_prism = BLOCK.register("dimensional_prism",
             () -> new Block(BlockBehaviour.Properties.of()));
     public static final RegistryObject<Block> meteor_nucleus_block = BLOCK.register("meteor_nucleus_block",
-            () -> new Block(BlockBehaviour.Properties.of().strength(9.0F, 10.0F).requiresCorrectToolForDrops()));
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(9F, 10F).requiresCorrectToolForDrops()));
 
     public static final RegistryObject<Block> jujube_wood_log = BLOCK.register("jujube_wood_log",
-            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG).strength(2.0F, 3.0F).requiresCorrectToolForDrops()));
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG)
+                    .strength(2F, 3F).requiresCorrectToolForDrops()));
     public static final RegistryObject<Block> jujube_wood_leaves = BLOCK.register("jujube_wood_leaves",
             () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES)));
     public static final RegistryObject<Block> jujube_wood_sapling = BLOCK.register("jujube_wood_sapling",
@@ -35,10 +39,22 @@ public class MomotinkerBlock {
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)));
 
     public static final RegistryObject<Block> lightning_strike_wood = BLOCK.register("lightning_strike_wood",
-            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG)
+                    .strength(5F, 6F).requiresCorrectToolForDrops()));
 
     public static final RegistryObject<Block> fruit_cake = BLOCK.register("fruit_cake",
             () -> new fruit_cake(BlockBehaviour.Properties.copy(Blocks.CAKE).noLootTable()));
+
+    public static final RegistryObject<Block> dragon_mithril_ore = BLOCK.register("dragon_mithril_ore",
+            () ->  new DropExperienceBlock(BlockBehaviour.Properties.of()
+                    .strength(8F, 4F).requiresCorrectToolForDrops()
+                    .lightLevel(state -> 10),UniformInt.of(12, 24)));
+
+    public static final RegistryObject<Block> titan_steel_ore = BLOCK.register("titan_steel_ore",
+            () ->  new DropExperienceBlock(BlockBehaviour.Properties.of()
+                    .strength(24F, 100F).requiresCorrectToolForDrops()
+                    .lightLevel(state -> 4),UniformInt.of(12, 24)));
+
 
     public static final BlockEntityTypeDeferredRegister BLOCK_ENTITIES = new BlockEntityTypeDeferredRegister(MOD_ID);
     public static final BlockDeferredRegisterExtension BLOCKS = new BlockDeferredRegisterExtension(MOD_ID);

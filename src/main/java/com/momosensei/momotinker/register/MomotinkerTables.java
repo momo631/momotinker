@@ -69,6 +69,13 @@ public class MomotinkerTables extends MomotinkerMod {
         output.accept(MomotinkerItem.fruit_cake.get());
         output.accept(MomotinkerItem.three_dollar_bill.get());
 
+        output.accept(MomotinkerItem.dragon_mithril.get());
+        output.accept(MomotinkerItem.raw_dragon_mithril.get());
+        output.accept(MomotinkerItem.dragon_mithril_ore.get());
+        output.accept(MomotinkerItem.titan_steel.get());
+        output.accept(MomotinkerItem.raw_titan_steel.get());
+        output.accept(MomotinkerItem.titan_steel_ore.get());
+
 //        output.accept(MomotinkerBlock.tinkerStation.get());
     }
 }

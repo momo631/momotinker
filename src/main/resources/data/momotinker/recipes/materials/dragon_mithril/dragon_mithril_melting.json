@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "momotinker:dragon_mithril"
+  },
+  "result": {
+    "fluid": "momotinker:molten_dragon_mithril",
+    "amount": 90
+  },
+  "temperature": 6500,
+  "time": 140
+}

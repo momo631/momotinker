@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 400,
+  "experience": 1,
+  "ingredient": {
+    "item": "momotinker:dragon_mithril_ore"
+  },
+  "result": {
+    "item": "momotinker:dragon_mithril"
+  }
+}

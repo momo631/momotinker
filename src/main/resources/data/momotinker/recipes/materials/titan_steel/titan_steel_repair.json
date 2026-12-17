@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "momotinker:titan_steel"
+  },
+  "value": 1,
+  "needed": 1,
+  "material": "momotinker:titan_steel"
+}

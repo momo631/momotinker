@@ -28,7 +28,7 @@ public class IncreaseAllAttributes extends StaticEffect{
         return true;
     }
     public @NotNull String getDescriptionId () {
-        return "effect.momotinker.increaseallattributes";
+        return "effect.momotinker.increase_all_attributes";
     }
     private void RemoveMobEffect(MobEffectEvent.Remove event) {
         if (event.getEffect()==MomotinkerEffects.IncreaseAllAttributes.get()){

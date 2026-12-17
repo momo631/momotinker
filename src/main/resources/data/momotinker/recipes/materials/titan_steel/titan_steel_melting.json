@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "momotinker:titan_steel"
+  },
+  "result": {
+    "fluid": "momotinker:molten_titan_steel",
+    "amount": 90
+  },
+  "temperature": 7500,
+  "time": 120
+}

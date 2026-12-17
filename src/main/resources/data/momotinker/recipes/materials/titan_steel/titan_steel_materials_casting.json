@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "name": "momotinker:molten_titan_steel",
+    "amount": 90
+  },
+  "temperature": 7500,
+  "output": "momotinker:titan_steel"
+}

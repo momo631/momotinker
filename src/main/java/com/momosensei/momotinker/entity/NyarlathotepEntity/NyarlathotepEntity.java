@@ -368,6 +368,7 @@ public class NyarlathotepEntity extends Projectile {
             double b = 0.02;
             if (getForm() == 2) {
                 b = 1;
+                a = 1;
             }
             for (int i = 0; i < 4; i++) {
                 Vec3 trailPos = pos.subtract(deltaMovement.normalize().scale(i * 0.25));

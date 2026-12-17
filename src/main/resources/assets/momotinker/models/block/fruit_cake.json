@@ -1,9 +1,9 @@
 {
   "textures": {
-    "particle": "block/fruit_cake/cake_side",
-    "bottom": "block/fruit_cake/cake_bottom",
-    "top": "block/fruit_cake/cake_top",
-    "side": "block/fruit_cake/cake_side"
+    "particle": "momotinker:block/fruit_cake/cake_side",
+    "bottom": "momotinker:block/fruit_cake/cake_bottom",
+    "top": "momotinker:block/fruit_cake/cake_top",
+    "side": "momotinker:block/fruit_cake/cake_side"
   },
   "elements": [
     {   "from": [ 1, 0, 1 ],

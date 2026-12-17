@@ -4,18 +4,19 @@
   "effect.momotinker.hongwen": "红温",
   "effect.momotinker.none": "忘阙人",
   "effect.momotinker.end": "引渡人",
-  "effect.momotinker.beswallow": "待吞食者",
-  "effect.momotinker.beswallowed": "已被吞食",
-  "effect.momotinker.wildheart": "狂徒之心",
-  "effect.momotinker.lostsoul": "失魂",
+  "effect.momotinker.be_swallow": "待吞食者",
+  "effect.momotinker.be_swallowed": "已被吞食",
+  "effect.momotinker.wild_heart": "狂徒之心",
+  "effect.momotinker.lost_soul": "失魂",
   "effect.momotinker.arrogant": "狂妄",
-  "effect.momotinker.fallingpreparation": "落星（准备）",
-  "effect.momotinker.fallingstar": "落星",
+  "effect.momotinker.falling_preparation": "落星（准备）",
+  "effect.momotinker.falling_star": "落星",
   "effect.momotinker.censored": "??????????",
-  "effect.momotinker.flamebatharmor": "浴炎战衣",
-  "effect.momotinker.increaseallattributes": "全属性增加",
+  "effect.momotinker.flame_bath_armor": "浴炎战衣",
+  "effect.momotinker.increase_all_attributes": "全属性增加",
+  "effect.momotinker.reduce_all_attributes": "全属性降低",
   "effect.momotinker.stiffening": "僵硬",
-  "effect.momotinker.reduceallattributes": "全属性降低",
+  "effect.momotinker.gravity_increases": "重力增加",
 
   "fluid.momotinker.molten_laomo": "熔融墨",
   "fluid.momotinker.molten_arriving_at_the_other_shore": "熔融彼岸",
@@ -48,6 +49,8 @@
   "fluid.momotinker.molten_rhythm_slime": "熔融音律史莱姆",
   "fluid.momotinker.molten_immortal_weiqi": "仙棋神意",
   "fluid.momotinker.molten_mountain_river_paintings": "山河卷意",
+  "fluid.momotinker.molten_dragon_mithril": "熔融龙脉秘银",
+  "fluid.momotinker.molten_titan_steel": "熔融泰坦钢",
 
   "item.momotinker.molten_laomo_bucket": "熔融墨桶",
   "item.momotinker.molten_arriving_at_the_other_shore_bucket": "熔融彼岸桶",
@@ -80,6 +83,8 @@
   "item.momotinker.molten_rhythm_slime_bucket": "熔融音律史莱姆桶",
   "item.momotinker.molten_immortal_weiqi_bucket": "仙棋神意桶",
   "item.momotinker.molten_mountain_river_paintings_bucket": "山河卷意桶",
+  "item.momotinker.molten_dragon_mithril_bucket": "龙脉秘银桶",
+  "item.momotinker.molten_titan_steel_bucket": "泰坦钢桶",
 
 
   "recipe.momotinker.modifier.cleansetheworld": "[荡涤天地]需要[贯星魔枪]作为前置",
@@ -289,6 +294,18 @@
   "item.momotinker.tooltip.three_dollar_bill1": "十分奇怪",
   "item.momotinker.tooltip.three_dollar_bill2": "工作台合成出纸的时候有10%的概率获得",
 
+  "item.momotinker.dragon_mithril": "§9龙脉秘银§",
+  "item.momotinker.raw_dragon_mithril": "§9粗龙银矿§",
+  "block.momotinker.dragon_mithril_ore": "§9龙银原矿§",
+  "item.momotinker.tooltip.dragon_mithril1": "深埋于地下日夜吸收地脉能量的传说锻材，极其稀有",
+  "item.momotinker.tooltip.dragon_mithril2": "生成:y大于120的山地群系",
+
+  "item.momotinker.titan_steel": "§4泰坦钢§",
+  "item.momotinker.raw_titan_steel": "§4粗泰坦矿§",
+  "block.momotinker.titan_steel_ore": "§4泰坦原矿§",
+  "item.momotinker.tooltip.titan_steel1": "传说中被巨人所遗留的锻材，极强的坚韧注定了它的不凡",
+  "item.momotinker.tooltip.titan_steel2": "生成:y低于-52的非海洋群系",
+
 
   "itemGroup.momotinker.tools": "墨工坊模组-工具",
 
@@ -450,6 +467,10 @@
   "material.momotinker.fruit_cake.encyclopedia": "尝尝彩虹!",
   "material.momotinker.three_dollar_bill": "3美元纸币",
   "material.momotinker.three_dollar_bill.encyclopedia": "像3美元的纸币一样奇怪",
+  "material.momotinker.dragon_mithril": "龙脉秘银",
+  "material.momotinker.dragon_mithril.encyclopedia": "深埋于地下日夜吸收地脉能量的传说锻材，极其稀有",
+  "material.momotinker.titan_steel": "泰坦钢",
+  "material.momotinker.titan_steel.encyclopedia": "传说中被巨人所遗留的锻材，极强的坚韧注定了它的不凡",
 
   "modifier.momotinker.laomochuji": "牢墨出击",
   "modifier.momotinker.laomochuji.flavor": "请输入文本",
@@ -939,7 +960,37 @@
 
   "modifier.momotinker.rainbow_tool": "3美元纸币",
   "modifier.momotinker.rainbow_tool.flavor": "彩虹工具",
-  "modifier.momotinker.rainbow_tool.description": "工具的攻击会附加其他材料的特性效果，每隔7秒随机一次，每上升一级格外附加一种材料"
+  "modifier.momotinker.rainbow_tool.description": "工具的攻击会附加其他材料的特性效果，每隔7秒随机一次，每上升一级格外附加一种材料",
+
+  "modifier.momotinker.dragon_masonry": "龙砌，龙气",
+  "modifier.momotinker.dragon_masonry.flavor": "龙陨落后，血脉扎根大地",
+  "modifier.momotinker.dragon_masonry.description": "减少50%的升级槽\n该工具减少的每个升级槽都将使工具造成的伤害提高10%\n攻击怪物时格外增加10%的伤害，且会附加迟顿效果",
+
+  "modifier.momotinker.dragon_contract": "龙契，龙气",
+  "modifier.momotinker.dragon_contract.flavor": "龙陨落后，血肉回馈大地",
+  "modifier.momotinker.dragon_contract.description": "减少50%的防御槽\n该工具减少的每个防御槽都将提供10%的魔法防御，减少超过10个防御槽时免疫魔法和无来源伤害\n穿戴时对周围生物具有一定的排斥效果，作用于怪物时效果提升",
+
+  "modifier.momotinker.secret_of_hill": "山丘秘藏",
+  "modifier.momotinker.secret_of_hill.flavor": "传说中山丘之王的秘藏",
+  "modifier.momotinker.secret_of_hill.description": "每级提供2个升级槽和防御槽，代价是属性修正为80%",
+
+  "modifier.momotinker.titan_forging": "泰坦之铸",
+  "modifier.momotinker.titan_forging.flavor": "泰坦以此铸造神兵，却不懂节约",
+  "modifier.momotinker.titan_forging.description": "减少50%的升级槽\n该工具减少的每个升级槽都将提供叠乘的10%属性\n攻击怪物时格外增加10%的伤害，且会附加重力增加效果",
+
+  "modifier.momotinker.titan_blessing": "泰坦之祝",
+  "modifier.momotinker.titan_blessing.flavor": "泰坦以此铸造神兵，却遗忘所余",
+  "modifier.momotinker.titan_blessing.description": "减少50%的防御槽\n该工具减少的每个防御槽都将提供叠乘的10%属性，减少超过10个防御槽时免疫一切中性和负面药水效果\n穿戴时对周围生物具有一定的重力增加效果，作用于怪物时效果提升",
+
+  "modifier.momotinker.secret_of_ground": "深岩秘藏",
+  "modifier.momotinker.secret_of_ground.flavor": "传说中深岩巨人的秘藏",
+  "modifier.momotinker.secret_of_ground.description": "每级提供2个升级槽和防御槽，代价是能力槽总数修正为80%",
+
+  "modifier.momotinker.rune_engraving": "卢恩刻纹",
+  "modifier.momotinker.rune_engraving.flavor": "以卢恩文字为媒介，激发材料中隐藏的能量，并以此给予武器祝福",
+  "modifier.momotinker.rune_engraving.description": "每级获得升级、防御、能力槽位各一个，代价是属性修正为75%",
+  "modifier.momotinker.tooltip.rune_engraving1": "卢恩共鸣:工具对槽位数量修改的效率翻倍",
+  "modifier.momotinker.tooltip.rune_engraving2": "大马士革纹路:工具全特性等级加二"
 
 
 }

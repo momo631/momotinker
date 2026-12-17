@@ -4,18 +4,19 @@
   "effect.momotinker.hongwen": "hongwen",
   "effect.momotinker.none": "none",
   "effect.momotinker.end": "end",
-  "effect.momotinker.beswallow": "be swallow",
-  "effect.momotinker.beswallowed": "be swallowed",
-  "effect.momotinker.wildheart": "wild heart",
-  "effect.momotinker.lostsoul": "lost soul",
+  "effect.momotinker.be_swallow": "be swallow",
+  "effect.momotinker.be_swallowed": "be swallowed",
+  "effect.momotinker.wild_heart": "wild heart",
+  "effect.momotinker.lost_soul": "lost soul",
   "effect.momotinker.arrogant": "arrogant",
-  "effect.momotinker.fallingpreparation": "falling preparation",
-  "effect.momotinker.fallingstar": "falling star",
+  "effect.momotinker.falling_preparation": "falling preparation",
+  "effect.momotinker.falling_star": "falling star",
   "effect.momotinker.censored": "??????????",
-  "effect.momotinker.flamebatharmor": "Flame Bath Armor",
-  "effect.momotinker.increaseallattributes": "Increase All Attributes",
+  "effect.momotinker.flame_bath_armor": "Flame Bath Armor",
+  "effect.momotinker.increase_all_attributes": "Increase All Attributes",
+  "effect.momotinker.reduce_all_attributes": "Reduce All Attributes",
   "effect.momotinker.stiffening": "Stiffening",
-  "effect.momotinker.reduceallattributes": "Reduce All Attributes",
+  "effect.momotinker.gravity_increases": "Gravity Increases",
 
   "fluid.momotinker.molten_laomo": "Molten Momo",
   "fluid.momotinker.molten_arriving_at_the_other_shore": "Molten Other Shore",
@@ -48,6 +49,8 @@
   "fluid.momotinker.molten_rhythm_slime": "Molten Rhythm Slime",
   "fluid.momotinker.molten_immortal_weiqi": "Molten Immortal Weiqi",
   "fluid.momotinker.molten_mountain_river_paintings": "Molten Mountain River Paintings",
+  "fluid.momotinker.molten_dragon_mithril": "Molten Dragon Mithril",
+  "fluid.momotinker.molten_titan_steel": "Molten Titan Steel",
   
   "item.momotinker.molten_laomo_bucket": "Molten Momo Bucket",
   "item.momotinker.molten_arriving_at_the_other_shore_bucket": "Molten Other Shore Bucket",
@@ -80,6 +83,8 @@
   "item.momotinker.molten_rhythm_slime_bucket": "Molten Rhythm Slime Bucket",
   "item.momotinker.molten_immortal_weiqi_bucket": "Molten Immortal Weiqi Bucket",
   "item.momotinker.molten_mountain_river_paintings_bucket": "Molten Mountain River Paintings Bucket",
+  "item.momotinker.molten_dragon_mithril_bucket": "Dragon Mithril Bucket",
+  "item.momotinker.molten_titan_steel_bucket": "Titan Steel Bucket",
   
 
   "recipe.momotinker.modifier.cleansetheworld": "[Cleanse The World] requires [Breakthrough Stars] as a prerequisite",
@@ -289,6 +294,18 @@
   "item.momotinker.tooltip.three_dollar_bill1": "queer as a three dollar bill",
   "item.momotinker.tooltip.three_dollar_bill2": "There is a 10% chance of obtaining when synthesizing paper on Crafting Table",
 
+  "item.momotinker.dragon_mithril": "§9Dragon Mithril§",
+  "item.momotinker.raw_dragon_mithril": "§9Raw Dragon Mithril§",
+  "block.momotinker.dragon_mithril_ore": "§9Dragon Mithril Ore§",
+  "item.momotinker.tooltip.dragon_mithril1": "The legendary forging material buried deep underground, absorbing energy from the earth's veins day and night, is extremely rare",
+  "item.momotinker.tooltip.dragon_mithril2": "Generate:y>120 Mountains Biomes",
+
+  "item.momotinker.titan_steel": "§4Titan Steel§",
+  "item.momotinker.raw_titan_steel": "§4Raw Titan Steel§",
+  "block.momotinker.titan_steel_ore": "§4Titan Steel Ore§",
+  "item.momotinker.tooltip.titan_steel1": "The forging material left by the giant in legend, with its extremely strong toughness, is destined to be extraordinary",
+  "item.momotinker.tooltip.titan_steel2": "Generate:y<-52 Non Oceanic Biomes",
+
 
   "itemGroup.momotinker.tools": "Momotinker Tools",
 
@@ -444,6 +461,10 @@
   "material.momotinker.fruit_cake.encyclopedia": "Taste the Rainbow!",
   "material.momotinker.three_dollar_bill": "3 Dollar Bill",
   "material.momotinker.three_dollar_bill.encyclopedia": "queer as a three dollar bill",
+  "material.momotinker.dragon_mithril": "Dragon Mithril",
+  "material.momotinker.dragon_mithril.encyclopedia": "The legendary forging material buried deep underground, absorbing energy from the earth's veins day and night, is extremely rare",
+  "material.momotinker.titan_steel": "Titan Steel",
+  "material.momotinker.titan_steel.encyclopedia": "The forging material left by the giant in legend, with its extremely strong toughness, is destined to be extraordinary",
 
   "modifier.momotinker.laomochuji": "laomochuji",
   "modifier.momotinker.laomochuji.flavor": "Test flavor",
@@ -933,6 +954,37 @@
 
   "modifier.momotinker.rainbow_tool": "3 Dollar Bill",
   "modifier.momotinker.rainbow_tool.flavor": "Rainbow tool",
-  "modifier.momotinker.rainbow_tool.description": "The attack of the tool will attach the characteristic effects of other materials, randomly every 7 seconds, and an additional material will be added for each level increase"
+  "modifier.momotinker.rainbow_tool.description": "The attack of the tool will attach the characteristic effects of other materials, randomly every 7 seconds, and an additional material will be added for each level increase",
+
+  "modifier.momotinker.dragon_masonry": "Dragon Masonry",
+  "modifier.momotinker.dragon_masonry.flavor": "Dragon meteorite falls behind, blood roots take root in the earth",
+  "modifier.momotinker.dragon_masonry.description": "Reduce upgrade slots by 50%\nEach upgrade slot reduced by this tool will increase the damage caused by the tool by 10%\nWhen attacking monsters, the damage is increased by an extra 10%, and there is an additional [Stiffening] effect",
+
+  "modifier.momotinker.dragon_contract": "Dragon Contract",
+  "modifier.momotinker.dragon_contract.flavor": "Dragon meteorite falls behind, flesh return to the earth",
+  "modifier.momotinker.dragon_contract.description": "Reduce defense slots by 50%\nEach defense slot reduced by this tool will provide 10% magic defense, reducing immune magic and no source damage when more than 10 defense slots are reduced\nWearing it has a certain repelling effect on surrounding creatures, and the effect is enhanced when applied to monsters",
+
+  "modifier.momotinker.secret_of_hill": "Secret Of Hill",
+  "modifier.momotinker.secret_of_hill.flavor": "The Secret Collection of the Legendary King of the Hills",
+  "modifier.momotinker.secret_of_hill.description": "Each level provides 2 upgrade slots and defense slots, at the cost of attribute correction to 80%",
+
+  "modifier.momotinker.titan_forging": "Titan Forging",
+  "modifier.momotinker.titan_forging.flavor": "Titans use this to forge divine weapons, but they do not know how to save",
+  "modifier.momotinker.titan_forging.description": "Reduce upgrade slots by 50%\nEach upgrade slot reduced by this tool will provide a 10% attribute for stacking\nWhen attacking monsters, the damage is increased by an extra 10%, and there is an additional [Gravity Increase] effect",
+
+  "modifier.momotinker.titan_blessing": "Titan Blessing",
+  "modifier.momotinker.titan_blessing.flavor": "Titans use this to forge divine weapons, but forget what remains",
+  "modifier.momotinker.titan_blessing.description": "Reduce defense slots by 50%\nEach defense slot reduced by this tool will provide a 10% stacking attribute, which immunizes against all neutral and negative potion effects when reducing more than 10 defense slots\nWhen worn, it has a certain [Gravity Increase] effect on surrounding creatures, and the effect is enhanced when applied to monsters",
+
+  "modifier.momotinker.secret_of_ground": "Secret Of Ground",
+  "modifier.momotinker.secret_of_ground.flavor": "The Secret Collection of the Legendary Deep Rock Giant",
+  "modifier.momotinker.secret_of_ground.description": "Each level provides 2 upgrade slots and defense slots, at the cost of reducing the total number of ability slots to 50%",
+
+  "modifier.momotinker.rune_engraving": "Rune Engraving",
+  "modifier.momotinker.rune_engraving.flavor": "Using the Rune script as a medium, stimulate the hidden energy in the material and use it to bless weapons",
+  "modifier.momotinker.rune_engraving.description": "Each level receives one upgrade, one defense, and one ability slot, but at the cost of attribute correction to 75%",
+  "modifier.momotinker.tooltip.rune_engraving1": "Rune Resonance: The efficiency of modifying slot quantities with tools has doubled",
+  "modifier.momotinker.tooltip.rune_engraving2": "Damascus Pattern: Tool full feature level plus two"
+
 
 }

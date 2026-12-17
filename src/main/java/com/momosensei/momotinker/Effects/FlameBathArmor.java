@@ -24,7 +24,7 @@ public class FlameBathArmor extends StaticEffect {
         return true;
     }
     public @NotNull String getDescriptionId () {
-        return "effect.momotinker.flamebatharmor";
+        return "effect.momotinker.flame_bath_armor";
     }
 
     @Override

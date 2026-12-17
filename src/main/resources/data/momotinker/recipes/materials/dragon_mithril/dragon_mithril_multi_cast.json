@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/ingot"
+  },
+  "cast_consumed": false,
+  "fluid": {
+    "name": "momotinker:molten_dragon_mithril",
+    "amount": 90
+  },
+  "result": "momotinker:dragon_mithril",
+  "cooling_time": 140
+}

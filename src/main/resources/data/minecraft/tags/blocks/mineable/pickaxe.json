@@ -3,6 +3,8 @@
   "values": [
     "momotinker:laomo_block",
     "momotinker:dimensional_prism",
-    "momotinker:meteor_nucleus_block"
+    "momotinker:meteor_nucleus_block",
+    "momotinker:dragon_mithril_ore",
+    "momotinker:titan_steel_ore"
   ]
 }

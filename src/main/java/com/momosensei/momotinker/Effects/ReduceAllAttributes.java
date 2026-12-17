@@ -30,7 +30,7 @@ public class ReduceAllAttributes extends StaticEffect{
         return true;
     }
     public @NotNull String getDescriptionId () {
-        return "effect.momotinker.reduceallattributes";
+        return "effect.momotinker.reduce_all_attributes";
     }
     private void RemoveMobEffect(MobEffectEvent.Remove event) {
         if (event.getEffect()==MomotinkerEffects.ReduceAllAttributes.get()){

@@ -1,8 +1,6 @@
 package com.momosensei.momotinker.register;
 
-import com.momosensei.momotinker.Items.block.dimensional_prism;
-import com.momosensei.momotinker.Items.block.lightning_strike_wood;
-import com.momosensei.momotinker.Items.block.meteor_nucleus_block;
+import com.momosensei.momotinker.Items.block.*;
 import com.momosensei.momotinker.Items.ingot.*;
 import com.momosensei.momotinker.Items.other.*;
 import com.momosensei.momotinker.Items.pull_entity;
@@ -66,6 +64,11 @@ public class MomotinkerItem {
 
     public static final RegistryObject<Item> three_dollar_bill = ITEMS.register("three_dollar_bill", () -> new three_dollar_bill(MomotinkerTables.material()));
 
+    public static final RegistryObject<Item> dragon_mithril = ITEMS.register("dragon_mithril", () -> new dragon_mithril(MomotinkerTables.material()));
+    public static final RegistryObject<Item> raw_dragon_mithril = ITEMS.register("raw_dragon_mithril", () -> new raw_dragon_mithril(MomotinkerTables.material()));
+    public static final RegistryObject<Item> titan_steel = ITEMS.register("titan_steel", () -> new titan_steel(MomotinkerTables.material()));
+    public static final RegistryObject<Item> raw_titan_steel = ITEMS.register("raw_titan_steel", () -> new raw_titan_steel(MomotinkerTables.material()));
+
     public static final RegistryObject<Item> spear_entity = ITEMS.register("spear_entity", ()->new Item(new Item.Properties()));
     public static final RegistryObject<Item> cleanse_item = ITEMS.register("cleanse_item",()-> new Item(new Item.Properties()));
     public static final RegistryObject<Item> twilight_ego = ITEMS.register("twilight_ego", () -> new twilight_ego(MomotinkerTables.material()));
@@ -95,6 +98,9 @@ public class MomotinkerItem {
     public static final RegistryObject<BlockItem> lightning_strike_wood = ITEMS.register("lightning_strike_wood", () -> new lightning_strike_wood(MomotinkerBlock.lightning_strike_wood.get(), new Item.Properties()));
 
     public static final RegistryObject<BlockItem> fruit_cake = ITEMS.register("fruit_cake", () -> new BlockItem(MomotinkerBlock.fruit_cake.get(), new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<BlockItem> dragon_mithril_ore = ITEMS.register("dragon_mithril_ore", () -> new dragon_mithril_ore(MomotinkerBlock.dragon_mithril_ore.get(), new Item.Properties()));
+    public static final RegistryObject<BlockItem> titan_steel_ore = ITEMS.register("titan_steel_ore", () -> new titan_steel_ore(MomotinkerBlock.titan_steel_ore.get(), new Item.Properties()));
 
 //    public static final RegistryObject<BlockItem> special_tinker = ITEMS.register("special_tinker_station", () ->  new BlockItem(MomotinkerBlock.special_tinker.get(),new Item.Properties()));
 

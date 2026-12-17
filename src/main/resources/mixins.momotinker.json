@@ -13,6 +13,8 @@
     "PlayerAttackMixin",
     "SweepWeaponAttackMixin",
     "TailPartSwappingMixin",
+    "ToolDataNBTMixin",
+    "ToolStackMixin",
     "temporaryattack.TemporaryAttackBowMixin",
     "temporaryattack.TemporaryAttackContextInvoker",
     "temporaryattack.TemporaryAttackCrossbowMixin",

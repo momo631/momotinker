@@ -3,6 +3,13 @@ package com.momosensei.momotinker.register;
 import com.momosensei.momotinker.Modifiers.modifiers.*;
 import com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.SwordIncarnon;
 import com.momosensei.momotinker.Modifiers.modifiers.UniverseModifiers.Doomsday;
+import com.momosensei.momotinker.Modifiers.modifiers.dragon_mithril.DragonContract;
+import com.momosensei.momotinker.Modifiers.modifiers.dragon_mithril.DragonMasonry;
+import com.momosensei.momotinker.Modifiers.modifiers.dragon_mithril.SecretOfHill;
+import com.momosensei.momotinker.Modifiers.modifiers.titan_steel.SecretOfGround;
+import com.momosensei.momotinker.Modifiers.modifiers.titan_steel.TitanBlessing;
+import com.momosensei.momotinker.Modifiers.modifiers.titan_steel.TitanForging;
+import com.momosensei.momotinker.Modifiers.modifiers.tools.slot.RuneEngraving;
 import slimeknights.tconstruct.library.modifiers.util.ModifierDeferredRegister;
 import slimeknights.tconstruct.library.modifiers.util.StaticModifier;
 
@@ -136,5 +143,13 @@ public class MomotinkerModifiers {
 
     public static final StaticModifier<RainbowEffects> rainbow_effects=MODIFIERS.register("rainbow_effects", RainbowEffects::new);
     public static final StaticModifier<RainbowTool> rainbow_tool=MODIFIERS.register("rainbow_tool", RainbowTool::new);
+
+    public static final StaticModifier<DragonMasonry> dragon_masonry=MODIFIERS.register("dragon_masonry", DragonMasonry::new);
+    public static final StaticModifier<DragonContract> dragon_contract=MODIFIERS.register("dragon_contract", DragonContract::new);
+    public static final StaticModifier<SecretOfHill> secret_of_hill=MODIFIERS.register("secret_of_hill", SecretOfHill::new);
+    public static final StaticModifier<TitanForging> titan_forging=MODIFIERS.register("titan_forging", TitanForging::new);
+    public static final StaticModifier<TitanBlessing> titan_blessing=MODIFIERS.register("titan_blessing", TitanBlessing::new);
+    public static final StaticModifier<SecretOfGround> secret_of_ground=MODIFIERS.register("secret_of_ground", SecretOfGround::new);
+    public static final StaticModifier<RuneEngraving> rune_engraving=MODIFIERS.register("rune_engraving", RuneEngraving::new);
 
 }

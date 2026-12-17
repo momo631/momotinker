@@ -37,7 +37,9 @@
     "immortal_weiqi": "#CED8E4",
     "mountain_river_paintings": "#B2A684",
     "fruit_cake": "#FF8ACB",
-    "three_dollar_bill": "#FFA0F5"
+    "three_dollar_bill": "#FFA0F5",
+    "dragon_mithril": "#91E5FF",
+    "titan_steel": "#704B4B"
   },
   "modifier.momotinker": {
     "laomochuji": "#596d99",
@@ -144,7 +146,15 @@
     "extreme_transformation": "#6DC754",
 
     "rainbow_effects": "#FF8ACB",
-    "rainbow_tool": "#FFA0F5"
+    "rainbow_tool": "#FFA0F5",
+
+    "dragon_masonry": "#91E5FF",
+    "dragon_contract": "#91E5FF",
+    "secret_of_hill": "#2F7EB3",
+    "titan_forging": "#782929",
+    "titan_blessing": "#782929",
+    "secret_of_ground": "#704B4B",
+    "rune_engraving": "#99A4B9"
 
   }
 }

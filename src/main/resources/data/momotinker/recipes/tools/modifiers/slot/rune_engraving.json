@@ -1,0 +1,33 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "momotinker:dragon_mithril",
+      "amount_needed": 1
+    },
+    {
+      "item": "momotinker:titan_steel",
+      "amount_needed": 1
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "amount_needed": 16
+    },
+    {
+      "item": "tconstruct:dragon_scale",
+      "amount_needed": 6
+    },
+    {
+      "item": "minecraft:obsidian",
+      "amount_needed": 6
+    }
+  ],
+  "level": {
+    "max": 5
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable"
+  },
+  "result": "momotinker:rune_engraving"
+}
