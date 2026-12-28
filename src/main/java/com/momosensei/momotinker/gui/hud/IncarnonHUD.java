@@ -2,7 +2,7 @@ package com.momosensei.momotinker.gui.hud;
 
 
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.IncarnonModifier;
+import com.momosensei.momotinker.Modifiers.modifiers.tools.incarnon.IncarnonModifier;
 import com.momosensei.momotinker.Momotinker;
 import com.momosensei.momotinker.gui.hud.state.IncarnonDrawTime;
 import net.minecraft.client.Minecraft;
@@ -16,7 +16,7 @@ import slimeknights.tconstruct.library.tools.nbt.ToolStack;
 
 import java.util.List;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.IncarnonModifier.is_incarnon;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.incarnon.IncarnonModifier.is_incarnon;
 import static com.momosensei.momotinker.Modifiers.momomodifier.isToolStack;
 
 public class IncarnonHUD {

@@ -50,7 +50,7 @@ import slimeknights.tconstruct.library.utils.Util;
 import java.util.Iterator;
 import java.util.List;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.SuperancientMetalsRealA.tpprotection;
+import static com.momosensei.momotinker.Modifiers.modifiers.dim_dark_gold.SuperancientMetalsRealA.tpprotection;
 import static com.momosensei.momotinker.Momotinker.getResource;
 import static com.momosensei.momotinker.Momotinker.getResourceLocation;
 import static net.minecraft.core.registries.Registries.DIMENSION;

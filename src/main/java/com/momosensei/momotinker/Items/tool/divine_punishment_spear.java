@@ -61,7 +61,7 @@ import slimeknights.tconstruct.library.tools.stat.ToolStats;
 import java.util.Iterator;
 import java.util.List;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.BreakthroughStars.breakthroughstar;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.abilities.BreakthroughStars.breakthroughstar;
 import static com.momosensei.momotinker.entity.MomotinkerEntitiesCreate.createSpear;
 import static slimeknights.tconstruct.library.modifiers.hook.interaction.GeneralInteractionModifierHook.KEY_DRAWTIME;
 

@@ -34,7 +34,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Random;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.GainsAlone.gainsalonepoints;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.abilities.GainsAlone.gainsalonepoints;
 import static com.momosensei.momotinker.Modifiers.momomodifier.getRemainingDurability;
 import static com.momosensei.momotinker.Modifiers.momomodifier.isToolStack;
 

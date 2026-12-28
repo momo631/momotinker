@@ -90,8 +90,8 @@
   "recipe.momotinker.modifier.cleansetheworld": "[Cleanse The World] requires [Breakthrough Stars] as a prerequisite",
   "recipe.momotinker.modifier.shadowofdamnation": "[Shadow Of Damnation] requires [Cleanse The World] as a prerequisite",
   "recipe.momotinker.modifier.expandedequipment": "This tool cannot apply reinforcement",
-  "recipe.momotinker.modifier.shortterminvestments": "[Short Term Investments] requires [Greedy and plundering] as a prerequisite and is mutually exclusive with [Long Term Investments]",
-  "recipe.momotinker.modifier.longterminvestments": "[Long Term Investments] requires [Greedy and plundering] as a prerequisite and is mutually exclusive with [Short Term Investments]",
+  "recipe.momotinker.modifier.shortterminvestments": "[Short Term Investments] is mutually exclusive with [Long Term Investments]",
+  "recipe.momotinker.modifier.longterminvestments": "[Long Term Investments] is mutually exclusive with [Short Term Investments]",
   "recipe.momotinker.modifier.crimsonqueen": "[Crimson Queen] is mutually exclusive with [Dimensional Slash]",
   "recipe.momotinker.modifier.yamato": "[Dimensional Slash] is mutually exclusive with [Crimson Queen]",
   "recipe.momotinker.modifier.eternalanger": "[Eternal Anger] needs to use [Over anger sin] as a prerequisite and strengthen mutual exclusion with other [Resonance of major sin]",
@@ -111,6 +111,10 @@
   "recipe.momotinker.modifier.cutting_edge_transformation": "This feature is mutually exclusive with [Extreme Transformation]",
   "recipe.momotinker.modifier.extreme_transformation": "This feature is mutually exclusive with [Cutting Edge Transformation]",
   "recipe.momotinker.modifier.too_few_parts": "Insufficient available parts",
+  "recipe.momotinker.modifier.bottom_road": "This feature is mutually exclusive with [Bottom No Road]",
+  "recipe.momotinker.modifier.bottom_no_road": "This feature is mutually exclusive with [Bottom Road]",
+  "recipe.momotinker.modifier.survive_chance": "This feature is mutually exclusive with [Survive Desperate]",
+  "recipe.momotinker.modifier.survive_desperate": "This feature is mutually exclusive with [Survive Chance]",
 
   "stat.tconstruct.slot.prefix.mystery": "Mystery:",
   "stat.tconstruct.slot.display.mystery": "Mystery",
@@ -984,7 +988,24 @@
   "modifier.momotinker.rune_engraving.flavor": "Using the Rune script as a medium, stimulate the hidden energy in the material and use it to bless weapons",
   "modifier.momotinker.rune_engraving.description": "Each level receives one upgrade, one defense, and one ability slot, but at the cost of attribute correction to 75%",
   "modifier.momotinker.tooltip.rune_engraving1": "Rune Resonance: The efficiency of modifying slot quantities with tools has doubled",
-  "modifier.momotinker.tooltip.rune_engraving2": "Damascus Pattern: Tool full feature level plus two"
+  "modifier.momotinker.tooltip.rune_engraving2": "Damascus Pattern: Tool full feature level plus two",
 
+  "modifier.momotinker.bottom_road": "Bottom Road",
+  "modifier.momotinker.bottom_road.flavor": "Being at the bottom, one can only climb up",
+  "modifier.momotinker.bottom_road.description": "The attribute of this tool has been adjusted to 75%\nThe attribute of this tool remains at its highest historical value",
+
+  "modifier.momotinker.bottom_no_road": "Bottom No Road",
+  "modifier.momotinker.bottom_no_road.flavor": "Being at the bottom, one can't go any lower",
+  "modifier.momotinker.bottom_no_road.description": "The attribute correction for players wearing or holding (depending on the type of tool) this equipment is adjusted to 75%\nThe attributes of the player wearing or holding this equipment will remain at their highest historical value",
+
+  "modifier.momotinker.survive_chance": "Survive Chance",
+  "modifier.momotinker.survive_chance.flavor": "I heard that people can see free movies when they encounter extremely dangerous situations",
+  "modifier.momotinker.survive_chance.description": "When wearing or holding (depending on the type of tool), if you receive any fatal damage, your health will be maintained at 1 point, and it cannot drop below 1 point for the next 8 seconds\nCause enough damage to remove the status, otherwise, when the time runs out, you will bear the remaining required amount",
+  "modifier.momotinker.tooltip.survive_chance1": "[Survive Chance]:Countdown ",
+
+  "modifier.momotinker.survive_desperate": "Survive Desperate",
+  "modifier.momotinker.survive_desperate.flavor": "I will die one day, but not today",
+  "modifier.momotinker.survive_desperate.description": "When wearing or holding (depending on the type of tool), if you receive fatal damage from a creature, your health will be maintained at 1 point and cannot drop below 1 point for the next 16 seconds\nThe state will be removed after the target dies, otherwise, the target will die immediately when time runs out",
+  "modifier.momotinker.tooltip.survive_desperate1": "[Survive Desperate]:Countdown "
 
 }

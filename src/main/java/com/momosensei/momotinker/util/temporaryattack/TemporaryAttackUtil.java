@@ -34,7 +34,7 @@ public final class TemporaryAttackUtil {
         if (original instanceof ToolStack tool) {
             return tool.copy();
         }
-        throw new IllegalArgumentException("A ToolStack is required to copy the complete tool NBT");
+        throw new IllegalArgumentException("ToolStack is required to copy the complete tool NBT");
     }
 
     public static ToolStack copyWithRandomMaterialTraits(IToolStackView original, RandomSource random) {

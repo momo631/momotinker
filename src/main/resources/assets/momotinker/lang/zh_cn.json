@@ -90,8 +90,8 @@
   "recipe.momotinker.modifier.cleansetheworld": "[荡涤天地]需要[贯星魔枪]作为前置",
   "recipe.momotinker.modifier.shadowofdamnation": "[天谴之影]需要[荡涤天地]作为前置",
   "recipe.momotinker.modifier.expandedequipment": "该工具无法施加强化",
-  "recipe.momotinker.modifier.shortterminvestments": "[短期投资]需要[贪夺]作为前置且与[长期投资]互斥",
-  "recipe.momotinker.modifier.longterminvestments": "[长期投资]需要[贪夺]作为前置且与[短期投资]互斥",
+  "recipe.momotinker.modifier.shortterminvestments": "[短期投资]与[长期投资]互斥",
+  "recipe.momotinker.modifier.longterminvestments": "[长期投资]与[短期投资]互斥",
   "recipe.momotinker.modifier.crimsonqueen": "[绯红女皇]与[次元斩]互斥",
   "recipe.momotinker.modifier.yamato": "[次元斩]与[绯红女皇]互斥",
   "recipe.momotinker.modifier.eternalanger": "[不灭之怒]需要[尽愤之罪]作为前置且与其他[侵蚀我心，大罪共鸣]强化互斥",
@@ -111,6 +111,10 @@
   "recipe.momotinker.modifier.cutting_edge_transformation": "该特性与[极端改造]互斥",
   "recipe.momotinker.modifier.extreme_transformation": "该特性与[尖端改造]互斥",
   "recipe.momotinker.modifier.too_few_parts": "可用部件不足",
+  "recipe.momotinker.modifier.bottom_road": "该特性与[谷底无路]互斥",
+  "recipe.momotinker.modifier.bottom_no_road": "该特性与[谷底之路]互斥",
+  "recipe.momotinker.modifier.survive_chance": "该特性与[绝境夺生]互斥",
+  "recipe.momotinker.modifier.survive_desperate": "该特性与[绝境逢生]互斥",
 
   "stat.tconstruct.slot.prefix.mystery": "奥秘槽:",
   "stat.tconstruct.slot.display.mystery": "奥秘",
@@ -990,7 +994,24 @@
   "modifier.momotinker.rune_engraving.flavor": "以卢恩文字为媒介，激发材料中隐藏的能量，并以此给予武器祝福",
   "modifier.momotinker.rune_engraving.description": "每级获得升级、防御、能力槽位各一个，代价是属性修正为75%",
   "modifier.momotinker.tooltip.rune_engraving1": "卢恩共鸣:工具对槽位数量修改的效率翻倍",
-  "modifier.momotinker.tooltip.rune_engraving2": "大马士革纹路:工具全特性等级加二"
+  "modifier.momotinker.tooltip.rune_engraving2": "大马士革纹路:工具全特性等级加二",
 
+  "modifier.momotinker.bottom_road": "谷底之路",
+  "modifier.momotinker.bottom_road.flavor": "只能向上爬",
+  "modifier.momotinker.bottom_road.description": "该工具的属性修正为75%\n该工具的属性将保持在历史最高值",
+
+  "modifier.momotinker.bottom_no_road": "谷底无路",
+  "modifier.momotinker.bottom_no_road.flavor": "没有下坡路",
+  "modifier.momotinker.bottom_no_road.description": "穿戴或持有(取决于工具类型)该装备的玩家的属性修正为75%\n穿戴或持有该装备的玩家的属性将保持在历史最高值",
+
+  "modifier.momotinker.survive_chance": "绝境逢生",
+  "modifier.momotinker.survive_chance.flavor": "听说人在遇到非常危险的情况下能看到免费电影",
+  "modifier.momotinker.survive_chance.description": "穿戴或持有(取决于工具类型)时，受到任意致命伤害时保持血量至1点，且后8秒内无法降至1点以下\n造成足够伤害来解除该状态，否则时间耗尽时承担剩余要求量",
+  "modifier.momotinker.tooltip.survive_chance1": "绝境逢生:倒计时",
+
+  "modifier.momotinker.survive_desperate": "绝境夺生",
+  "modifier.momotinker.survive_desperate.flavor": "我终有一天会死，但不是今天",
+  "modifier.momotinker.survive_desperate.description": "穿戴或持有(取决于工具类型)时，受到由生物造成的致命伤害时保持血量至1点，且后16秒内无法降至1点以下\n该目标死亡后解除该状态，否则时间耗尽时立即死亡",
+  "modifier.momotinker.tooltip.survive_desperate1": "绝境夺生:倒计时"
 
 }

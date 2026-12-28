@@ -1,6 +1,6 @@
 package com.momosensei.momotinker.network.packet;
 
-import com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.IncarnonModifier;
+import com.momosensei.momotinker.Modifiers.modifiers.tools.incarnon.IncarnonModifier;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.network.NetworkEvent;

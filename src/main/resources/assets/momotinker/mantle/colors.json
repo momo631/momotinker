@@ -99,8 +99,10 @@
     "thermonuclearzone": "#793D1A",
     "selfcrystallization": "#BEFBFF",
     "lifeprogram": "#F873D3D",
-    "longterminvestments": "#0065FF",
-    "shortterminvestments": "#00A6FF",
+
+    "longterminvestments": "#0228FF",
+    "shortterminvestments": "#00137D",
+
     "superancientmetalsc": "#D88CE4",
     "superancientmetalsrealc": "#EFCCF6",
     "timeechoes": "#4AFFA4",
@@ -142,8 +144,8 @@
     "legendary_sword": "#FB670B",
     "scorching_sword": "#FE9700",
 
-    "cutting_edge_transformation": "#8EC98E",
-    "extreme_transformation": "#6DC754",
+    "cutting_edge_transformation": "#1FA300",
+    "extreme_transformation": "#105200",
 
     "rainbow_effects": "#FF8ACB",
     "rainbow_tool": "#FFA0F5",
@@ -154,7 +156,12 @@
     "titan_forging": "#782929",
     "titan_blessing": "#782929",
     "secret_of_ground": "#704B4B",
-    "rune_engraving": "#99A4B9"
+    "rune_engraving": "#99A4B9",
 
+    "bottom_road": "#EFFF1F",
+    "bottom_no_road": "#D8C800",
+
+    "survive_chance": "#5E5E5E",
+    "survive_desperate": "#2D2D2D"
   }
 }

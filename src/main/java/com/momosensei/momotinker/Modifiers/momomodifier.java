@@ -5,11 +5,13 @@ import com.c2h6s.etstlib.register.EtSTLibHooks;
 import com.c2h6s.etstlib.tool.hooks.CriticalAttackModifierHook;
 import com.c2h6s.etstlib.tool.hooks.LeftClickModifierHook;
 import com.c2h6s.etstlib.tool.hooks.ModifyDamageSourceModifierHook;
-import com.momosensei.momotinker.Modifiers.hook.SlotTrackerHook;
+import com.momosensei.momotinker.Modifiers.hook.SlotRebuildHook;
+import com.momosensei.momotinker.Modifiers.hook.StatHistoryHook;
 import com.momosensei.momotinker.Modifiers.hook.SweepAttackModifierHook;
 import com.momosensei.momotinker.register.MomotinkerHook;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
@@ -91,7 +93,7 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
         ToolDamageModifierHook,ModifyDamageSourceModifierHook,  VolatileDataModifierHook, RequirementsModifierHook, ValidateModifierHook,
         RepairFactorModifierHook, ModifierTraitHook, ProtectionModifierHook, ProjectileShootModifierHook, SlotStackModifierHook,
         GeneralInteractionModifierHook, CriticalAttackModifierHook, MeleeHitToolHook, SweepAttackModifierHook, LeftClickModifierHook,
-        RawDataModifierHook, SlotTrackerHook {
+        RawDataModifierHook, SlotRebuildHook, StatHistoryHook {
 
     public momomodifier() {
         MinecraftForge.EVENT_BUS.addListener(this::OnLivingHurt);
@@ -113,7 +115,7 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
         builder.addHook(this, ModifierHooks.PROTECTION, ModifierHooks.MODIFIER_TRAITS,ModifierHooks.PROJECTILE_SHOT);
         builder.addHook(this, ModifierHooks.SLOT_STACK, ModifierHooks.GENERAL_INTERACT, EtSTLibHooks.CRITICAL_ATTACK);
         builder.addHook(this, ToolHooks.MELEE_HIT, MomotinkerHook.SWEEP_ATTACK, EtSTLibHooks.LEFT_CLICK);
-        builder.addHook(this, ModifierHooks.RAW_DATA, MomotinkerHook.SLOT_TRACKER);
+        builder.addHook(this, ModifierHooks.RAW_DATA, MomotinkerHook.SLOT_REBUILD, MomotinkerHook.STAT_HISTORY);
 
     }
 
@@ -306,12 +308,21 @@ public abstract class momomodifier extends Modifier implements MeleeDamageModifi
     }
     @Override
     public SlotType getTrackedSlot() {
-        return SlotTrackerHook.super.getTrackedSlot();
+        return SlotRebuildHook.super.getTrackedSlot();
     }
     @Override
     public void onRebuildEnd(IToolStackView tool, ModifierEntry modifier, int maxValue) {
-        SlotTrackerHook.super.onRebuildEnd(tool, modifier, maxValue);
+        SlotRebuildHook.super.onRebuildEnd(tool, modifier, maxValue);
     }
+    @Override
+    public ResourceLocation getHistoryKey() {
+        return StatHistoryHook.super.getHistoryKey();
+    }
+    @Override
+    public void onStatsBuilt(IToolStackView tool, ModifierEntry modifier) {
+        StatHistoryHook.super.onStatsBuilt(tool, modifier);
+    }
+
     public float onGetMeleeDamage(IToolStackView tool, ModifierEntry modifier, ToolAttackContext context, float baseDamage, float damage) {
         return damage;
     }

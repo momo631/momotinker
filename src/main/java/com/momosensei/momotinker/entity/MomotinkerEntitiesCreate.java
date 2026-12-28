@@ -19,7 +19,7 @@ import slimeknights.tconstruct.library.tools.nbt.ToolStack;
 import slimeknights.tconstruct.library.tools.stat.ToolStats;
 
 import static com.momosensei.momotinker.Items.tool.entropy_burning_cube.crystallized;
-import static com.momosensei.momotinker.Modifiers.modifiers.BreakthroughStars.breakthroughstar;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.abilities.BreakthroughStars.breakthroughstar;
 import static slimeknights.tconstruct.library.modifiers.Modifier.RANDOM;
 import static slimeknights.tconstruct.library.tools.stat.ToolStats.ACCURACY;
 

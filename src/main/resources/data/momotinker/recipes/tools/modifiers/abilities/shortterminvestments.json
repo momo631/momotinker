@@ -3,7 +3,7 @@
   "allow_crystal": true,
   "inputs": [
     {
-      "item": "minecraft:diamond",
+      "item": "minecraft:netherite_ingot",
       "amount_needed": 4
     },
     {
@@ -32,10 +32,5 @@
   },
   "tools": {
     "tag": "tconstruct:modifiable/durability"
-  },
-  "requirements": {
-    "name": "momotinker:intendingplunder",
-    "level": 1,
-    "error": "recipe.momotinker.modifier.shortterminvestments"
   }
 }

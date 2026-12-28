@@ -22,7 +22,7 @@ import java.util.function.Supplier;
 
 import static com.momosensei.momotinker.Items.tool.entropy_burning_cube.liverization;
 import static com.momosensei.momotinker.Items.tool.nyarlathotep.*;
-import static com.momosensei.momotinker.Modifiers.modifiers.ProjectionOfSuffering.disaster;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.ProjectionOfSuffering.disaster;
 import static com.momosensei.momotinker.Modifiers.momomodifier.createNewTool;
 import static com.momosensei.momotinker.Momotinker.getResource;
 import static com.momosensei.momotinker.entity.MomotinkerEntitiesCreate.createPull;

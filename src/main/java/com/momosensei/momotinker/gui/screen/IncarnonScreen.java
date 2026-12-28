@@ -30,7 +30,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.IncarnonModifiers.IncarnonModifier.*;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.incarnon.IncarnonModifier.*;
 
 @OnlyIn(Dist.CLIENT)
 public class IncarnonScreen extends AbstractContainerScreen<IncarnonMenu> {

@@ -1,0 +1,36 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "minecraft:netherite_ingot",
+      "amount_needed": 4
+    },
+    {
+      "item": "momotinker:jealous_notes",
+      "amount_needed": 8
+    },
+    {
+      "item": "minecraft:raw_iron_block",
+      "amount_needed": 7
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
+    },
+    {
+      "item": "momotinker:meteor_nucleus",
+      "amount_needed": 4
+    }
+  ],
+  "level": {
+    "max": 1
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable/durability"
+  },
+  "result": "momotinker:bottom_no_road",
+  "slots": {
+    "abilities": 1
+  }
+}

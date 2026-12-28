@@ -40,8 +40,8 @@ import slimeknights.tconstruct.library.tools.stat.ToolStats;
 import java.util.Iterator;
 import java.util.List;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.CrimsonQueen.crimsonlayers;
-import static com.momosensei.momotinker.Modifiers.modifiers.CrimsonQueen.crimsontime;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.abilities.CrimsonQueen.crimsonlayers;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.abilities.CrimsonQueen.crimsontime;
 import static com.momosensei.momotinker.entity.MomotinkerEntitiesCreate.createSlash;
 import static slimeknights.tconstruct.library.modifiers.hook.interaction.GeneralInteractionModifierHook.KEY_DRAWTIME;
 import static slimeknights.tconstruct.library.tools.stat.ToolStats.ACCURACY;

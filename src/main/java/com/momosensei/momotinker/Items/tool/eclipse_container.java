@@ -44,7 +44,7 @@ import slimeknights.tconstruct.library.utils.Util;
 import java.util.Iterator;
 import java.util.List;
 
-import static com.momosensei.momotinker.Modifiers.modifiers.ProjectionOfSuffering.disaster;
+import static com.momosensei.momotinker.Modifiers.modifiers.tools.ProjectionOfSuffering.disaster;
 import static slimeknights.tconstruct.library.modifiers.hook.interaction.GeneralInteractionModifierHook.KEY_DRAWTIME;
 
 public class eclipse_container extends ModifiableItem {
